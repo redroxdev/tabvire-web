@@ -1,0 +1,1389 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tabvire — Tu antigua tablet, tu nuevo centro de control</title>
+  <meta name="description" content="Convierte tu antigua tablet Android en una pantalla inteligente para tu escritorio. Controla tu música, consulta el tiempo y monitoriza tu ordenador desde un único lugar.">
+  <meta name="theme-color" content="#101014">
+  <meta name="color-scheme" content="dark">
+  <meta name="author" content="Tabvire">
+
+  <link rel="canonical" id="canonical-link" href="./">
+  <link rel="icon" href="assets/img/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="assets/img/favicon-32.png" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/img/icon-192.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tabvire">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="Tabvire — Tu antigua tablet, tu nuevo centro de control" id="og-title">
+  <meta property="og:description" content="Convierte tu antigua tablet Android en una pantalla inteligente para tu escritorio. Controla tu música, consulta el tiempo y monitoriza tu ordenador desde un único lugar." id="og-description">
+  <meta property="og:image" content="assets/img/og-image.png" id="og-image">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Tabvire">
+  <meta property="og:url" content="./" id="og-url">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tabvire — Tu antigua tablet, tu nuevo centro de control" id="twitter-title">
+  <meta name="twitter:description" content="Convierte tu antigua tablet Android en una pantalla inteligente para tu escritorio. Controla tu música, consulta el tiempo y monitoriza tu ordenador desde un único lugar." id="twitter-description">
+  <meta name="twitter:image" content="assets/img/og-image.png" id="twitter-image">
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#inicio" data-i18n="skip">Saltar al contenido</a>
+
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12.5" rx="2"/><path d="M8 20.5h8M12 16.5v4"/></symbol>
+      <symbol id="i-tablet" viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></symbol>
+      <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2.5 12h4.2l2.8-6.5 4.1 13 2.6-6.5h5.3"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></symbol>
+      <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7.2 18.5h9.6a3.9 3.9 0 0 0 .7-7.74A6 6 0 0 0 6 9.8a4.35 4.35 0 0 0 1.2 8.7Z"/></symbol>
+      <symbol id="i-partly" viewBox="0 0 24 24"><path d="M8.2 3.5v1.7M3.8 5.4l1.2 1.2M2 9.8h1.8M13.9 5.4l-1.2 1.2"/><path d="M4.9 10.2a3.9 3.9 0 0 1 7.5-1.1"/><path d="M9 19h7.3a3.2 3.2 0 0 0 .6-6.34A4.9 4.9 0 0 0 7.6 12 3.6 3.6 0 0 0 9 19Z"/></symbol>
+      <symbol id="i-rain" viewBox="0 0 24 24"><path d="M7 15.5h10a3.8 3.8 0 0 0 .6-7.55A5.8 5.8 0 0 0 6.1 7.4 4.1 4.1 0 0 0 7 15.5Z"/><path d="M8.5 18.5l-.7 1.7M12.5 18.5l-.7 1.7M16.5 18.5l-.7 1.7"/></symbol>
+      <symbol id="i-music" viewBox="0 0 24 24"><path d="M9.2 18V5.3l10-2v12.4"/><circle cx="6.2" cy="18" r="3"/><circle cx="16.2" cy="15.7" r="3"/></symbol>
+      <symbol id="i-news" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8.5h10M7 12.5h10M7 16.5h6"/></symbol>
+      <symbol id="i-deck" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></symbol>
+      <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1.5"/><rect x="10" y="10" width="4" height="4"/><path d="M9.5 3.5V7M14.5 3.5V7M9.5 17v3.5M14.5 17v3.5M3.5 9.5H7M3.5 14.5H7M17 9.5h3.5M17 14.5h3.5"/></symbol>
+      <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4 17a8.5 8.5 0 1 1 16 0"/><path d="M12 13l4-4.5"/><circle cx="12" cy="14" r="1.5"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v5.7c0 4.7-3.3 7.4-8 9.3-4.7-1.9-8-4.6-8-9.3V6l8-3Z"/><path d="M8.3 12l2.6 2.6 4.8-5.1"/></symbol>
+      <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2.5 8.5a14.2 14.2 0 0 1 19 0M5.5 12.2a9.6 9.6 0 0 1 13 0M8.6 15.9a5 5 0 0 1 6.8 0"/><circle cx="12" cy="19.5" r="1"/></symbol>
+      <symbol id="i-windows" viewBox="0 0 24 24"><path d="M3.5 5.5h8v6h-8zM12.5 5.5h8v6h-8zM3.5 12.5h8v6h-8zM12.5 12.5h8v6h-8z"/></symbol>
+      <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></symbol>
+      <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19.5 12h-15M10.5 6l-6 6 6 6"/></symbol>
+      <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 4.5v15M6 13.5l6 6 6-6"/></symbol>
+      <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M10 5.5H5.5A1.5 1.5 0 0 0 4 7v11.5A1.5 1.5 0 0 0 5.5 20H17a1.5 1.5 0 0 0 1.5-1.5V14"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.5l4.7 4.7L19.5 6.8"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3.5v11.5M7.5 10.5l4.5 4.5 4.5-4.5M4.5 20h15"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 4 5.7 4 9s-1.4 6.3-4 9c-2.6-2.7-4-5.7-4-9s1.4-6.3 4-9Z"/></symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5M12 14.5v2.5"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.2"/></symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.2v13.6L19 12 8 5.2Z" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5.5h3.2v13H8zM12.8 5.5H16v13h-3.2z" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-prev" viewBox="0 0 24 24"><path d="M6 5.5v13M18 6l-9 6 9 6V6Z" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-next" viewBox="0 0 24 24"><path d="M18 5.5v13M6 6l9 6-9 6V6Z" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-volume" viewBox="0 0 24 24"><path d="M4 9.5h3.2l4.3-3.5v12l-4.3-3.5H4zM15 9.2a4 4 0 0 1 0 5.6M17.5 6.8a7.5 7.5 0 0 1 0 10.4"/></symbol>
+      <symbol id="i-mute" viewBox="0 0 24 24"><path d="M4 9.5h3.2l4.3-3.5v12l-4.3-3.5H4zM15.5 9.5l5 5M20.5 9.5l-5 5"/></symbol>
+      <symbol id="i-gamepad" viewBox="0 0 24 24"><path d="M7.5 8h9a4.5 4.5 0 0 1 4.3 5.8l-1 3.2a2.4 2.4 0 0 1-4.2.7L14.2 16H9.8l-1.4 1.7a2.4 2.4 0 0 1-4.2-.7l-1-3.2A4.5 4.5 0 0 1 7.5 8Z"/><path d="M8 11v3M6.5 12.5h3M15.5 11.5h.01M17.5 13.5h.01"/></symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5.5h16v11H9l-5 3.5v-14.5Z"/><path d="M8 9.5h8M8 12.8h5"/></symbol>
+      <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3.5 7.5a2 2 0 0 1 2-2h4l2 2.2h7a2 2 0 0 1 2 2v7.8a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2V7.5Z"/></symbol>
+      <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3.5h8l4 4v13H6v-17Z"/><path d="M14 3.5v4h4M9 12h6M9 15.5h6"/></symbol>
+      <symbol id="i-calculator" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h.01M12 11h.01M16 11h.01M8 14.5h.01M12 14.5h.01M16 14.5h.01M8 18h.01M12 18h.01M16 18h.01"/></symbol>
+      <symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="6" width="12.5" height="12" rx="2"/><path d="M15.5 10.5l5.5-2.8v8.6l-5.5-2.8"/></symbol>
+      <symbol id="i-sunrise" viewBox="0 0 24 24"><path d="M5 17h14M7.5 17a4.5 4.5 0 0 1 9 0M12 4v5M9.5 6.5L12 4l2.5 2.5M3 20.5h18"/></symbol>
+      <symbol id="i-sunset" viewBox="0 0 24 24"><path d="M5 17h14M7.5 17a4.5 4.5 0 0 1 9 0M12 9V4M9.5 6.5L12 9l2.5-2.5M3 20.5h18"/></symbol>
+    </defs>
+  </svg>
+
+  <header class="site-header" data-header>
+    <div class="wrap nav">
+      <a class="brand" href="#inicio" aria-label="Tabvire — inicio" data-i18n-aria-label="brand.home">
+        <img src="assets/img/tabvire-logo.svg" alt="Tabvire" width="224" height="64">
+      </a>
+
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú" data-i18n-aria-label="nav.menuOpen" data-nav-toggle>
+        <svg class="icon nav__toggle-open" aria-hidden="true" focusable="false"><use href="#i-menu"></use></svg>
+        <svg class="icon nav__toggle-close" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg>
+      </button>
+
+      <div class="nav__menu" id="nav-menu" data-nav-menu>
+        <ul class="nav__links">
+          <li><a class="nav__link" href="#funcionalidades" data-i18n="nav.features">Funcionalidades</a></li>
+          <li><a class="nav__link" href="#como-funciona" data-i18n="nav.how">Cómo funciona</a></li>
+          <li><a class="nav__link" href="#compatibilidad" data-i18n="nav.compatibility">Compatibilidad</a></li>
+          <li><a class="nav__link" href="#descargas" data-i18n="nav.downloads">Descargas</a></li>
+          <li><a class="nav__link" href="#documentacion" data-i18n="nav.docs">Guía</a></li>
+        </ul>
+
+        <div class="nav__github">
+          <a class="nav__github-link" data-github-href="repo" href="#" target="_blank" rel="noopener noreferrer" hidden>
+            <span data-i18n="nav.github">GitHub</span>
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-external"></use></svg>
+          </a>
+          <span class="nav__github-pending" data-github-pending aria-disabled="true" title="Pendiente de publicar" data-i18n-title="common.pendingRelease" data-i18n-aria-label="common.pendingRelease">
+            <span data-i18n="nav.github">GitHub</span>
+            <span class="pending-pill" data-i18n="nav.pending">Pendiente</span>
+          </span>
+        </div>
+
+        <div class="lang-switch" role="group" aria-label="Idioma" data-i18n-aria-label="nav.langLabel">
+          <button type="button" class="lang-switch__btn" data-lang-btn="es" lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-switch__btn" data-lang-btn="en" lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="hero__grid">
+          <div class="hero__copy">
+            <p class="eyebrow hero__eyebrow"><span class="eyebrow__dot"></span><span data-i18n="hero.eyebrow">Tabvire 3.0 · Android a Windows</span></p>
+            <h1 class="hero__title" id="hero-title">
+              <span data-i18n="hero.titleA">Tu antigua tablet.</span>
+              <span class="hero__title-accent" data-i18n="hero.titleB">Tu nuevo centro de control.</span>
+            </h1>
+            <p class="hero__lead" data-i18n="hero.lead">Convierte tu antigua tablet Android en una pantalla inteligente para tu escritorio. Controla tu música, consulta el tiempo y monitoriza tu ordenador desde un único lugar.</p>
+
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#descargas">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg>
+                <span data-i18n="hero.ctaPrimary">Descargar Tabvire</span>
+              </a>
+              <a class="btn btn--ghost" href="#funcionalidades">
+                <span data-i18n="hero.ctaSecondary">Descubrir funcionalidades</span>
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-down"></use></svg>
+              </a>
+            </div>
+
+            <div class="hero__compat">
+              <span class="chip chip--compat">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-tablet"></use></svg>
+                <span data-i18n="hero.compat">Android 4.1 o superior · verificado</span>
+              </span>
+              <span class="hero__indicator">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-windows"></use></svg>
+                <span data-i18n="hero.win">Windows 10/11 x64</span>
+              </span>
+              <span class="hero__indicator">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-wifi"></use></svg>
+                <span data-i18n="hero.local">Conexión local · puerto 8080</span>
+              </span>
+            </div>
+          </div>
+
+          <figure class="hero__figure" data-reveal>
+            <div class="tablet-wrap">
+              <div class="tablet" role="img" aria-label="Tablet con el panel de Tabvire: reloj digital 10:42, tiempo en [location removed], tarjeta de música, métricas del PC y rail lateral PC, Noticias y Mes." data-i18n-aria-label="hero.mockAria">
+                <div class="tablet__screen">
+                  <div class="dash" aria-hidden="true">
+                    <div class="dash__clock">
+                      <div class="dash__topline"><span class="dash__brand">TABVIRE</span><span class="dash__online"><i></i><span data-i18n="mock.online">EN LÍNEA</span></span></div>
+                      <div class="seven seven--hero" data-seven="10:42"></div>
+                      <div class="dash__date"><span data-i18n="mock.date">MAR · 29 DIC</span></div>
+                    </div>
+
+                    <div class="dash__weather mock-panel">
+                      <div class="mock-topline"><span data-i18n="mock.weatherLabel">TIEMPO EN VIVO</span><span>Open-Meteo</span></div>
+                      <div class="dash__weather-main">
+                        <svg class="w-icon" aria-hidden="true" focusable="false"><use href="#i-partly"></use></svg>
+                        <div class="dash__temp"><strong>17°</strong><span data-i18n="mock.condition">Parcialmente nublado</span></div>
+                      </div>
+                      <div class="dash__loc">[location removed]</div>
+                      <div class="dash__weather-meta">
+                        <span><b>19°</b> / 11°</span>
+                        <span data-i18n="mock.feels">Sensación 16°</span>
+                        <span data-i18n="mock.rain">Lluvia 10%</span>
+                      </div>
+                    </div>
+
+                    <div class="dash__media mock-panel">
+                      <div class="cover cover--sm">
+                        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-music"></use></svg>
+                        <span class="cover__tag" data-i18n="mock.cover">PORTADA</span>
+                      </div>
+                      <div class="dash__media-body">
+                        <div class="mock-topline"><span data-i18n="mock.nowPlaying">REPRODUCIENDO</span><span>Spotify</span></div>
+                        <div class="dash__track">Midnight City</div>
+                        <div class="dash__artist">M83</div>
+                        <div class="dash__progress"><span style="width: 42%"></span></div>
+                        <div class="dash__times"><span>1:38</span><span>4:03</span></div>
+                        <div class="dash__controls">
+                          <span><svg class="icon icon--fill" aria-hidden="true" focusable="false"><use href="#i-prev"></use></svg></span>
+                          <span class="is-main"><svg class="icon icon--fill" aria-hidden="true" focusable="false"><use href="#i-pause"></use></svg></span>
+                          <span><svg class="icon icon--fill" aria-hidden="true" focusable="false"><use href="#i-next"></use></svg></span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="dash__pc mock-panel">
+                      <div class="mock-topline"><span data-i18n="mock.thisPc">ESTE PC</span><span>DESKTOP</span></div>
+                      <div class="pc-gauges">
+                        <div class="pc-gauge">
+                          <div class="pc-gauge__ring" style="--value: 34; --ring: var(--accent)"><b>34</b></div>
+                          <span>CPU</span>
+                        </div>
+                        <div class="pc-gauge">
+                          <div class="pc-gauge__ring" style="--value: 22; --ring: var(--accent-2)"><b>22</b></div>
+                          <span>GPU</span>
+                        </div>
+                        <div class="pc-gauge">
+                          <div class="pc-gauge__ring" style="--value: 61; --ring: #C4B5FD"><b>61</b></div>
+                          <span>RAM</span>
+                        </div>
+                      </div>
+                      <div class="pc-bars">
+                        <i style="height: 34%"></i><i style="height: 40%"></i><i style="height: 28%"></i><i style="height: 46%"></i><i style="height: 52%"></i><i style="height: 38%"></i><i style="height: 30%"></i><i style="height: 44%"></i><i style="height: 58%"></i><i style="height: 36%"></i><i style="height: 42%"></i><i style="height: 48%"></i><i style="height: 32%"></i><i style="height: 40%"></i><i style="height: 54%"></i><i style="height: 62%"></i><i style="height: 46%"></i><i style="height: 38%"></i><i style="height: 50%"></i><i style="height: 42%"></i><i style="height: 30%"></i><i style="height: 36%"></i><i style="height: 48%"></i><i style="height: 56%"></i><i style="height: 44%"></i><i style="height: 34%"></i><i style="height: 40%"></i><i style="height: 46%"></i><i style="height: 38%"></i><i style="height: 44%"></i>
+                      </div>
+                      <div class="dash__pc-meta"><span data-i18n="mock.gpuLine">GPU · 6 GB VRAM</span><span data-i18n="mock.diskLine">Disco C: 68%</span></div>
+                    </div>
+
+                    <div class="dash__rail" aria-hidden="true">
+                      <div class="rail-item is-active">
+                        <svg class="icon" focusable="false"><use href="#i-monitor"></use></svg>
+                        <span>PC</span>
+                      </div>
+                      <div class="rail-item">
+                        <svg class="icon" focusable="false"><use href="#i-news"></use></svg>
+                        <span data-i18n="mock.newsShort">Noticias</span>
+                      </div>
+                      <div class="rail-item">
+                        <svg class="icon" focusable="false"><use href="#i-calendar"></use></svg>
+                        <span data-i18n="mock.monthShort">Mes</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <figcaption class="mock-caption">
+              <span><i class="dot"></i><span data-i18n="common.representation">Representación de la interfaz</span></span>
+              <span data-i18n="common.representationMeta">Tablet 16:10 · Panel en vivo</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <dl class="spec-strip" data-reveal>
+          <div class="spec-strip__item">
+            <dt data-i18n="stats.forecastValue">7 días</dt>
+            <dd data-i18n="stats.forecastLabel">Previsión deslizable sobre el tiempo en vivo</dd>
+          </div>
+          <div class="spec-strip__item">
+            <dt data-i18n="stats.deckValue">32</dt>
+            <dd data-i18n="stats.deckLabel">Accesos fijos en el Deck, con huecos apagados</dd>
+          </div>
+          <div class="spec-strip__item">
+            <dt data-i18n="stats.reconnectValue">4 s</dt>
+            <dd data-i18n="stats.reconnectLabel">Reconexión automática si se cae la red o el servidor</dd>
+          </div>
+          <div class="spec-strip__item">
+            <dt data-i18n="stats.accountsValue">0</dt>
+            <dd data-i18n="stats.accountsLabel">Cuentas, nube y telemetría. Todo se queda en casa</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section features" id="funcionalidades" aria-labelledby="features-title">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <div class="section-head__main">
+            <p class="eyebrow" data-i18n="features.kicker">01 — Funcionalidades</p>
+            <h2 id="features-title" data-i18n-html="features.title">Todo tu escritorio, <em>en la tablet que ya tienes.</em></h2>
+          </div>
+          <p class="section-head__lead" data-i18n="features.lead">Reloj, tiempo, noticias, monitorización y música. Cada panel está pensado para mirarlo de reojo y seguir con lo tuyo.</p>
+        </header>
+
+        <div class="bento">
+          <article class="feature feature--time" data-reveal>
+            <p class="feature__kicker" data-i18n="feat.time.kicker">Reloj</p>
+            <h3 class="feature__title" data-i18n="feat.time.title">La hora, de un vistazo.</h3>
+            <div class="clock-demo" aria-hidden="true">
+              <div class="seven seven--card" data-seven="10:42"></div>
+              <span class="clock-demo__date" data-i18n="mock.date">MAR · 29 DIC</span>
+            </div>
+            <p class="feature__body" data-i18n="feat.time.body">Reloj y fecha en siete segmentos, con dígitos grandes y legibles desde lejos. Sin desbloqueos ni widgets de por medio.</p>
+          </article>
+
+          <article class="feature feature--weather" data-reveal>
+            <div class="feature__split">
+              <div class="feature__text">
+                <p class="feature__kicker" data-i18n="feat.weather.kicker">Tiempo</p>
+                <h3 class="feature__title" data-i18n="feat.weather.title">El tiempo, sin abrir otra app.</h3>
+                <p class="feature__body" data-i18n="feat.weather.body">Datos en vivo de Open-Meteo para [location removed] por defecto, con ubicación configurable mediante argumentos de lanzamiento avanzados.</p>
+                <ul class="tick-list">
+                  <li data-i18n="feat.weather.point1">Sensación térmica, humedad, viento y rachas con dirección, nubosidad, lluvia, presión, máxima y mínima, probabilidad de lluvia, UV, amanecer y atardecer.</li>
+                  <li data-i18n="feat.weather.point2">Previsión de 7 días: se superpone al tiempo en vivo al deslizar a la izquierda, sin fondo de tarjeta. La vista actual se oculta mientras está abierta.</li>
+                </ul>
+              </div>
+
+              <div class="weather-demo" aria-hidden="true">
+                <div class="weather-demo__pair">
+                  <div class="weather-state">
+                    <span class="weather-state__label" data-i18n="wm.live">Ahora</span>
+                    <div class="weather-state__main">
+                      <svg class="w-icon w-icon--lg" focusable="false"><use href="#i-partly"></use></svg>
+                      <div><strong>17°</strong><span data-i18n="mock.condition">Parcialmente nublado</span></div>
+                    </div>
+                    <p class="weather-state__place">[location removed] <span>· <b>19°</b> / 11°</span></p>
+                    <div class="weather-state__grid">
+                      <span data-i18n="wm.feels">Sensación 16°</span>
+                      <span data-i18n="wm.humidity">Humedad 64%</span>
+                      <span data-i18n="wm.wind">Viento 12 km/h NO</span>
+                      <span data-i18n="wm.gusts">Rachas 24 km/h</span>
+                      <span data-i18n="wm.clouds">Nubes 38%</span>
+                      <span data-i18n="wm.rain">Lluvia 0 mm</span>
+                    </div>
+                    <div class="weather-state__foot">
+                      <span data-i18n="wm.pressure">Presión 1018 hPa</span>
+                      <span data-i18n="wm.rainChance">Lluvia 10%</span>
+                      <span data-i18n="wm.uv">UV 2</span>
+                      <span data-i18n="wm.sunrise">Amanecer 08:17</span>
+                      <span data-i18n="wm.sunset">Atardecer 17:38</span>
+                    </div>
+                  </div>
+
+                  <span class="weather-demo__arrow" aria-hidden="true">
+                    <svg class="icon" focusable="false"><use href="#i-arrow-left"></use></svg>
+                  </span>
+
+                  <div class="weather-state weather-state--forecast">
+                    <span class="weather-state__label" data-i18n="wm.forecast">7 días</span>
+                    <ul class="forecast-demo">
+                      <li><span data-i18n="days.tue">Mar</span><svg class="icon" focusable="false"><use href="#i-partly"></use></svg><b>18°</b><em>10°</em></li>
+                      <li><span data-i18n="days.wed">Mié</span><svg class="icon" focusable="false"><use href="#i-sun"></use></svg><b>19°</b><em>11°</em></li>
+                      <li><span data-i18n="days.thu">Jue</span><svg class="icon" focusable="false"><use href="#i-rain"></use></svg><b>17°</b><em>9°</em></li>
+                      <li><span data-i18n="days.fri">Vie</span><svg class="icon" focusable="false"><use href="#i-cloud"></use></svg><b>16°</b><em>8°</em></li>
+                      <li><span data-i18n="days.sat">Sáb</span><svg class="icon" focusable="false"><use href="#i-partly"></use></svg><b>18°</b><em>9°</em></li>
+                      <li><span data-i18n="days.sun">Dom</span><svg class="icon" focusable="false"><use href="#i-sun"></use></svg><b>20°</b><em>11°</em></li>
+                      <li><span data-i18n="days.mon">Lun</span><svg class="icon" focusable="false"><use href="#i-partly"></use></svg><b>21°</b><em>12°</em></li>
+                    </ul>
+                  </div>
+                </div>
+                <p class="weather-demo__hint"><svg class="icon" focusable="false"><use href="#i-arrow-left"></use></svg><span data-i18n="wm.swipeHint">Desliza a la izquierda: la previsión ocupa el lugar del tiempo en vivo.</span></p>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature feature--media" data-reveal>
+            <div class="feature__text">
+              <p class="feature__kicker" data-i18n="feat.media.kicker">Multimedia</p>
+              <h3 class="feature__title" data-i18n="feat.media.title">Tu música, con portada y control real.</h3>
+              <p class="feature__body" data-i18n="feat.media.body">Título, artista, portada y barra de progreso con posición y duración. Play/pausa, anterior y siguiente funcionan cuando el reproductor expone esas acciones en la sesión de medios de Windows.</p>
+            </div>
+
+            <div class="media-demo" aria-hidden="true">
+              <div class="cover cover--demo">
+                <svg class="icon" focusable="false"><use href="#i-music"></use></svg>
+                <span class="cover__tag" data-i18n="mock.cover">PORTADA</span>
+              </div>
+              <div class="media-demo__body">
+                <div class="mock-topline"><span data-i18n="mock.nowPlaying">REPRODUCIENDO</span><span>Spotify</span></div>
+                <div class="media-demo__title">Midnight City</div>
+                <div class="media-demo__artist">M83</div>
+                <div class="media-demo__progress"><span style="width: 42%"></span></div>
+                <div class="media-demo__times"><span>1:38</span><span>4:03</span></div>
+                <div class="media-demo__controls">
+                  <span><svg class="icon icon--fill" focusable="false"><use href="#i-prev"></use></svg></span>
+                  <span class="is-main"><svg class="icon icon--fill" focusable="false"><use href="#i-pause"></use></svg></span>
+                  <span><svg class="icon icon--fill" focusable="false"><use href="#i-next"></use></svg></span>
+                </div>
+              </div>
+              <div class="media-demo__chips">
+                <span class="mock-chip"><svg class="icon" focusable="false"><use href="#i-mute"></use></svg><span data-i18n="mm.muteApp">Silenciar app</span></span>
+                <span class="mock-chip"><svg class="icon" focusable="false"><use href="#i-volume"></use></svg><span data-i18n="mm.volDown">Volumen −5%</span></span>
+                <span class="mock-chip"><svg class="icon" focusable="false"><use href="#i-volume"></use></svg><span data-i18n="mm.volUp">Volumen +5%</span></span>
+                <span class="mock-chip mock-chip--osd"><span data-i18n="mm.osd">OSD 70%</span></span>
+              </div>
+            </div>
+
+            <ul class="tick-list tick-list--cols">
+              <li data-i18n="feat.media.point1">Portada desde la miniatura de la sesión de Windows; si no llega, búsqueda de respaldo en Deezer o iTunes. Spotify suele necesitar ese respaldo.</li>
+              <li data-i18n="feat.media.point2">Chip para silenciar una app concreta mediante su sesión de audio de Windows y volumen maestro en pasos del ±5 %, con aviso OSD en pantalla.</li>
+            </ul>
+          </article>
+
+          <article class="feature feature--monitor" data-reveal>
+            <p class="feature__kicker" data-i18n="feat.monitor.kicker">Monitorización</p>
+            <h3 class="feature__title" data-i18n="feat.monitor.title">Mira dentro del PC.</h3>
+
+            <div class="monitor-demo" aria-hidden="true">
+              <div class="gauges">
+                <div class="gauge">
+                  <div class="gauge__ring" style="--value: 34; --ring: var(--accent)"><span>34<small>%</small></span></div>
+                  <p>CPU</p>
+                </div>
+                <div class="gauge">
+                  <div class="gauge__ring" style="--value: 22; --ring: var(--accent-2)"><span>22<small>%</small></span></div>
+                  <p>GPU</p>
+                </div>
+                <div class="gauge">
+                  <div class="gauge__ring" style="--value: 61; --ring: #C4B5FD"><span>61<small>%</small></span></div>
+                  <p>RAM</p>
+                </div>
+              </div>
+              <div class="history">
+                <div class="history__head"><span data-i18n="feat.monitor.history">Historial CPU</span><span>30</span></div>
+                <div class="history__bars">
+                  <i style="height: 34%"></i><i style="height: 40%"></i><i style="height: 28%"></i><i style="height: 46%"></i><i style="height: 52%"></i><i style="height: 38%"></i><i style="height: 30%"></i><i style="height: 44%"></i><i style="height: 58%"></i><i style="height: 36%"></i><i style="height: 42%"></i><i style="height: 48%"></i><i style="height: 32%"></i><i style="height: 40%"></i><i style="height: 54%"></i><i style="height: 62%"></i><i style="height: 46%"></i><i style="height: 38%"></i><i style="height: 50%"></i><i style="height: 42%"></i><i style="height: 30%"></i><i style="height: 36%"></i><i style="height: 48%"></i><i style="height: 56%"></i><i style="height: 44%"></i><i style="height: 34%"></i><i style="height: 40%"></i><i style="height: 46%"></i><i style="height: 38%"></i><i style="height: 44%"></i>
+                </div>
+              </div>
+              <div class="monitor-meta">
+                <span data-i18n="mock.gpuLine">GPU · 6 GB VRAM</span>
+                <span data-i18n="mock.diskLine">Disco C: 68%</span>
+              </div>
+              <div class="monitor-meta monitor-meta--sub">
+                <span data-i18n="feat.monitor.net">Red ↓ 1.2 MB/s · ↑ 0.3 MB/s</span>
+                <span data-i18n="feat.monitor.temp">Temp. 54 °C · opcional</span>
+              </div>
+            </div>
+
+            <p class="feature__body" data-i18n="feat.monitor.body">Gauges de CPU, GPU y RAM, con 30 muestras de historial. Además: nombre de la GPU, VRAM, uso de disco y velocidad de red.</p>
+            <p class="feature__note" data-i18n="feat.monitor.temps">Temperaturas opcionales mediante LibreHardwareMonitor, OpenHardwareMonitor, NVIDIA o contadores de Windows. Si no hay fuente disponible, no se inventan datos.</p>
+          </article>
+
+          <article class="feature feature--news" data-reveal>
+            <p class="feature__kicker" data-i18n="feat.news.kicker">Noticias</p>
+            <h3 class="feature__title" data-i18n="feat.news.title">Titulares de MMA, UFC y boxeo.</h3>
+            <p class="feature__body" data-i18n="feat.news.body">Google News RSS alimenta la pestaña de noticias. Las no leídas se cuentan en un badge; puedes descartar titulares uno a uno o limpiarlos todos.</p>
+
+            <div class="news-demo" aria-hidden="true">
+              <div class="news-demo__head">
+                <div class="news-demo__tabs">
+                  <span class="is-active" data-i18n="nm.all">Todo</span>
+                  <span>MMA</span>
+                  <span>UFC</span>
+                  <span data-i18n="nm.boxing">Boxeo</span>
+                </div>
+                <span class="unread-badge"><span data-i18n="nm.unread">3 sin leer</span></span>
+              </div>
+              <ul class="news-demo__list">
+                <li>
+                  <span class="news-demo__cat">MMA</span>
+                  <p data-i18n="nm.h1">Claves de la próxima cartelera de MMA</p>
+                  <svg class="icon" focusable="false"><use href="#i-close"></use></svg>
+                </li>
+                <li>
+                  <span class="news-demo__cat">UFC</span>
+                  <p data-i18n="nm.h2">Movimientos de ranking tras la última velada</p>
+                  <svg class="icon" focusable="false"><use href="#i-close"></use></svg>
+                </li>
+                <li>
+                  <span class="news-demo__cat" data-i18n="nm.boxing">Boxeo</span>
+                  <p data-i18n="nm.h3">Fecha y posibles sedes de un título mundial</p>
+                  <svg class="icon" focusable="false"><use href="#i-close"></use></svg>
+                </li>
+              </ul>
+              <div class="news-demo__foot">
+                <span>Google News RSS</span>
+                <span class="news-demo__clear" data-i18n="nm.clear">Limpiar</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature feature--extra" data-reveal>
+            <p class="feature__kicker" data-i18n="feat.extra.kicker">Interacción</p>
+            <h3 class="feature__title" data-i18n="feat.extra.title">Pequeños detalles que se notan cada día.</h3>
+            <ol class="extra-list">
+              <li>
+                <span class="extra-list__num">01</span>
+                <div><h4 data-i18n="feat.extra.gestures.title">Gestos que quitan pasos</h4><p data-i18n="feat.extra.gestures.body">Desliza a la izquierda en el panel para abrir la previsión; a la derecha para abrir el Deck. Desliza a la izquierda o pulsa Atrás para volver.</p></div>
+              </li>
+              <li>
+                <span class="extra-list__num">02</span>
+                <div><h4 data-i18n="feat.extra.rail.title">Rail PC / Noticias / Mes</h4><p data-i18n="feat.extra.rail.body">Tres paneles con transiciones animadas para saltar entre monitorización, titulares y calendario.</p></div>
+              </li>
+              <li>
+                <span class="extra-list__num">03</span>
+                <div><h4 data-i18n="feat.extra.reconnect.title">Reconexión cada 4 segundos</h4><p data-i18n="feat.extra.reconnect.body">Si se cae la Wi-Fi o el servidor no responde, la app reintenta la conexión sola.</p></div>
+              </li>
+              <li>
+                <span class="extra-list__num">04</span>
+                <div><h4 data-i18n="feat.extra.updates.title">Actualización en línea</h4><p data-i18n="feat.extra.updates.body">El servidor entrega el APK con version.json y comprobación SHA-256, manteniendo applicationId y clave de firma.</p></div>
+              </li>
+              <li>
+                <span class="extra-list__num">05</span>
+                <div><h4 data-i18n="feat.extra.lang.title">Español e inglés</h4><p data-i18n="feat.extra.lang.body">Toda la app, en el idioma que elijas.</p></div>
+              </li>
+              <li>
+                <span class="extra-list__num">06</span>
+                <div><h4 data-i18n="feat.extra.local.title">Local de principio a fin</h4><p data-i18n="feat.extra.local.body">Datos en la tablet (SharedPreferences) y en la carpeta del PC. Sin cuentas, nube ni telemetría.</p></div>
+              </li>
+            </ol>
+          </article>
+
+          <article class="feature feature--deck" data-reveal>
+            <div class="feature__text">
+              <p class="feature__kicker" data-i18n="feat.deck.kicker">Deck</p>
+              <h3 class="feature__title feature__title--xl" data-i18n="feat.deck.title">32 accesos. Una pantalla limpia.</h3>
+              <p class="feature__body" data-i18n="feat.deck.body">Desliza a la derecha en cualquier punto del panel: el reloj, el tiempo y los paneles desaparecen y queda solo el lanzador a pantalla completa.</p>
+              <ul class="tick-list">
+                <li data-i18n="feat.deck.point1">Lanza EXE, LNK, URL o enlaces steam:// en el PC con un toque.</li>
+                <li data-i18n="feat.deck.point2">Cada slot tiene su chip de silencio para activar o desactivar el audio de esa app.</li>
+                <li data-i18n="feat.deck.point3">Se configura desde Tabvire Server, en «Personalizar Deck»: hasta 32 entradas con nombre, destino, argumentos, color, icono y proceso de audio.</li>
+                <li data-i18n="feat.deck.point4">Detecta por defecto Steam, Spotify, Discord, Edge, Chrome, Explorer, Notepad y Calculator.</li>
+                <li data-i18n="feat.deck.point5">Vuelve deslizando a la izquierda o con el botón Atrás.</li>
+              </ul>
+            </div>
+
+            <div class="deck-demo">
+              <div class="deck-demo__head">
+                <div>
+                  <span class="deck-demo__kicker" data-i18n="deck.mockTitle">Deck</span>
+                  <span class="deck-demo__count">32</span>
+                </div>
+                <span class="deck-demo__hint">
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-left"></use></svg>
+                  <span data-i18n="deck.mockHint">Desliza a la izquierda para volver</span>
+                </span>
+              </div>
+              <div class="deck-grid" id="deck-demo" aria-hidden="true"></div>
+              <p class="sr-only" data-i18n="deck.srSummary">Vista del Deck: nueve accesos configurados y veintitrés espacios apagados, sobre un total de 32.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section life" id="segunda-vida" aria-labelledby="life-title">
+      <div class="wrap">
+        <div class="life__grid">
+          <div class="life__copy" data-reveal>
+            <p class="eyebrow" data-i18n="life.kicker">02 — Segunda vida</p>
+            <h2 id="life-title" data-i18n-html="life.title">Una segunda vida para tu <em>tablet.</em></h2>
+            <p class="life__lead" data-i18n="life.body">No hace falta comprar otra pantalla para tener un centro de control en el escritorio. Si tienes una tablet Android 4.1 o superior y un PC con Windows, ya tienes casi todo.</p>
+            <p data-i18n="life.body2">Tabvire es una app nativa: nada de WebView, nada de navegador. La tablet pone la pantalla y los gestos; el trabajo pesado se queda en el PC. Ambos se hablan por tu red privada, sin cuentas ni servicios en la nube.</p>
+            <a class="text-link" href="#compatibilidad">
+              <span data-i18n="life.link">Ver requisitos de compatibilidad</span>
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-down"></use></svg>
+            </a>
+          </div>
+
+          <div class="life__visual" aria-hidden="true" data-reveal>
+            <div class="life__before">
+              <span class="life__tag" data-i18n="life.before">Antes</span>
+              <div class="old-tablet">
+                <svg class="icon" focusable="false"><use href="#i-lock"></use></svg>
+                <span data-i18n="life.beforeLabel">Una tablet guardada en el cajón</span>
+              </div>
+            </div>
+            <div class="life__after">
+              <span class="life__tag life__tag--accent" data-i18n="life.after">Ahora</span>
+              <div class="life-screen">
+                <div class="life-screen__top">
+                  <div class="life-screen__clock">
+                    <div class="seven seven--life" data-seven="10:42"></div>
+                    <span class="life-screen__date" data-i18n="mock.date">MAR · 29 DIC</span>
+                  </div>
+                  <div class="life-screen__weather">
+                    <svg class="icon" focusable="false"><use href="#i-partly"></use></svg>
+                    <strong>17°</strong>
+                    <span data-i18n="mock.condition">Parcialmente nublado</span>
+                  </div>
+                </div>
+                <div class="life-screen__meters">
+                  <div class="life-meter"><span>CPU</span><span class="life-meter__bar"><i style="width: 34%"></i></span><b>34%</b></div>
+                  <div class="life-meter"><span>GPU</span><span class="life-meter__bar"><i style="width: 22%"></i></span><b>22%</b></div>
+                  <div class="life-meter"><span>RAM</span><span class="life-meter__bar"><i style="width: 61%"></i></span><b>61%</b></div>
+                </div>
+                <div class="life-screen__bottom">
+                  <div class="life-screen__media">
+                    <span class="cover cover--xs"><svg class="icon" focusable="false"><use href="#i-music"></use></svg></span>
+                    <div class="life-screen__track">
+                      <b>Midnight City</b>
+                      <small>M83</small>
+                      <span class="life-screen__bar"><i></i></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="principles" data-reveal>
+          <article class="principle">
+            <span class="principle__num">01</span>
+            <h3 data-i18n="life.principle1.title">App nativa Android</h3>
+            <p data-i18n="life.principle1.body">Sin WebView ni dependencia de un navegador.</p>
+          </article>
+          <article class="principle">
+            <span class="principle__num">02</span>
+            <h3 data-i18n="life.principle2.title">El PC hace el trabajo</h3>
+            <p data-i18n="life.principle2.body">La tablet muestra y controla; el cálculo se queda en Windows.</p>
+          </article>
+          <article class="principle">
+            <span class="principle__num">03</span>
+            <h3 data-i18n="life.principle3.title">Red privada local</h3>
+            <p data-i18n="life.principle3.body">Misma Wi-Fi o LAN. Puerto 8080 por defecto.</p>
+          </article>
+          <article class="principle">
+            <span class="principle__num">04</span>
+            <h3 data-i18n="life.principle4.title">Control sin Internet</h3>
+            <p data-i18n="life.principle4.body">Solo el tiempo, las noticias y la portada de respaldo salen a la red.</p>
+          </article>
+          <article class="principle">
+            <span class="principle__num">05</span>
+            <h3 data-i18n="life.principle5.title">Cero cuentas y nube</h3>
+            <p data-i18n="life.principle5.body">Tus datos se quedan en tus dispositivos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section how" id="como-funciona" aria-labelledby="how-title">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <div class="section-head__main">
+            <p class="eyebrow" data-i18n="how.kicker">03 — Cómo funciona</p>
+            <h2 id="how-title" data-i18n-html="how.title">Tres pasos. <em>Cero cuentas.</em></h2>
+          </div>
+          <p class="section-head__lead" data-i18n="how.lead">Del instalador a tu escritorio en unos minutos. Sin configurar un servidor en la nube ni abrir puertos del router.</p>
+        </header>
+
+        <div class="flow" role="img" aria-label="Diagrama de conexión: Tabvire Server en el PC envía datos y estado a la tablet por la red privada; la tablet envía órdenes y control de vuelta." data-i18n-aria-label="how.flowAria" data-reveal>
+          <div class="flow__node flow__node--pc">
+            <div class="flow__icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-monitor"></use></svg></div>
+            <span class="flow__kicker" data-i18n="flow.pc.kicker">PC · Windows 10/11 x64</span>
+            <strong class="flow__name">Tabvire Server 3.0</strong>
+            <span class="flow__desc" data-i18n="flow.pc.body">WinForms + Node 24 local</span>
+            <div class="flow__chips">
+              <span data-i18n="flow.pc.chip1">Instalador incluido</span>
+              <span data-i18n="flow.pc.chip2">Puerto 8080</span>
+            </div>
+          </div>
+
+          <div class="flow__connector" aria-hidden="true">
+            <div class="flow__wire flow__wire--fwd"><span data-i18n="flow.data">Datos y estado</span><i></i></div>
+            <div class="flow__wire flow__wire--back"><i></i><span data-i18n="flow.control">Órdenes y control</span></div>
+            <div class="flow__mobile">
+              <span><b>↓</b> <span data-i18n="flow.data">Datos y estado</span></span>
+              <span><b>↑</b> <span data-i18n="flow.control">Órdenes y control</span></span>
+            </div>
+          </div>
+
+          <div class="flow__node flow__node--lan">
+            <div class="flow__lan-ring">
+              <div class="flow__icon flow__icon--lan"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-wifi"></use></svg></div>
+            </div>
+            <span class="flow__kicker" data-i18n="flow.lan.kicker">Red privada</span>
+            <strong class="flow__name" data-i18n="flow.lan.title">Wi-Fi o LAN</strong>
+            <span class="flow__desc" data-i18n="flow.lan.body">Misma red, misma casa</span>
+            <div class="flow__chips">
+              <span data-i18n="flow.lan.chip">Sin reenvío de puertos</span>
+            </div>
+          </div>
+
+          <div class="flow__connector" aria-hidden="true">
+            <div class="flow__wire flow__wire--fwd"><span data-i18n="flow.data">Datos y estado</span><i></i></div>
+            <div class="flow__wire flow__wire--back"><i></i><span data-i18n="flow.control">Órdenes y control</span></div>
+            <div class="flow__mobile">
+              <span><b>↓</b> <span data-i18n="flow.data">Datos y estado</span></span>
+              <span><b>↑</b> <span data-i18n="flow.control">Órdenes y control</span></span>
+            </div>
+          </div>
+
+          <div class="flow__node flow__node--tablet">
+            <div class="flow__icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-tablet"></use></svg></div>
+            <span class="flow__kicker" data-i18n="flow.tablet.kicker">Tablet · Android 4.1+</span>
+            <strong class="flow__name">Tabvire 3.0</strong>
+            <span class="flow__desc" data-i18n="flow.tablet.body">App nativa, sin WebView</span>
+            <div class="flow__chips">
+              <span data-i18n="flow.tablet.chip1">Reintento cada 4 s</span>
+              <span data-i18n="flow.tablet.chip2">ES / EN</span>
+            </div>
+          </div>
+        </div>
+
+        <ol class="steps">
+          <li class="step" data-reveal>
+            <span class="step__num">01</span>
+            <div>
+              <h3 data-i18n="step.1.title">Instala Tabvire Server en el PC.</h3>
+              <p data-i18n="step.1.body">Ejecuta Tabvire-Setup.exe. Node 24 va incluido, así que no tienes que instalar nada más. El servidor usa tu IPv4 privada y el puerto 8080 por defecto.</p>
+              <span class="step__meta" data-i18n="step.1.meta">Windows 10/11 x64</span>
+            </div>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__num">02</span>
+            <div>
+              <h3 data-i18n="step.2.title">Pon la tablet en la misma red.</h3>
+              <p data-i18n="step.2.body">Instala Tabvire.apk (Android 4.1 o superior), abre la app y mantén el PC encendido. Si la conexión se pierde, la tablet lo reintenta cada 4 segundos.</p>
+              <span class="step__meta" data-i18n="step.2.meta">Wi-Fi privada · sin USB</span>
+            </div>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__num">03</span>
+            <div>
+              <h3 data-i18n="step.3.title">Controla, desliza y personaliza.</h3>
+              <p data-i18n="step.3.body">Usa el rail PC / Noticias / Mes, desliza a la izquierda para los 7 días de previsión y a la derecha para el Deck. Configura tus 32 accesos desde «Personalizar Deck», en el PC.</p>
+              <span class="step__meta" data-i18n="step.3.meta">Hasta 32 accesos en el Deck</span>
+            </div>
+          </li>
+        </ol>
+
+        <p class="how__note" data-reveal>
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shield"></use></svg>
+          <span data-i18n="how.note">Sin puertos abiertos al exterior. Sin cuentas. Sin nube. Solo tu PC y tu tablet en la misma red privada.</span>
+        </p>
+      </div>
+    </section>
+
+    <section class="section compat" id="compatibilidad" aria-labelledby="compat-title">
+      <div class="wrap">
+        <div class="compat__grid">
+          <div class="compat__intro" data-reveal>
+            <p class="eyebrow" data-i18n="compat.kicker">04 — Compatibilidad</p>
+            <h2 id="compat-title" data-i18n-html="compat.title">Compatibilidad <em>sin letra pequeña.</em></h2>
+            <p class="compat__lead" data-i18n="compat.lead">Esto es lo que necesitas para que Tabvire funcione, lo que está probado y lo que depende de tu equipo.</p>
+
+            <div class="tested">
+              <div class="tested__row">
+                <span class="tested__status tested__status--solid"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span data-i18n="compat.physically">Probado físicamente</span></span>
+                <strong data-i18n="compat.physicallyValue">Android 4.1</strong>
+              </div>
+              <div class="tested__row">
+                <span class="tested__status tested__status--solid"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span data-i18n="compat.verified">Verificado</span></span>
+                <strong data-i18n="compat.verifiedValue">Windows 11 x64</strong>
+              </div>
+              <div class="tested__row">
+                <span class="tested__status"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-info"></use></svg><span data-i18n="compat.theory">Compatible en teoría</span></span>
+                <strong data-i18n="compat.theoryValue">Android 4.1+</strong>
+              </div>
+            </div>
+          </div>
+
+          <dl class="spec-list" data-reveal>
+            <div class="spec-row">
+              <dt>
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-tablet"></use></svg>
+                <span data-i18n="compat.tablet.label">Tablet</span>
+              </dt>
+              <dd>
+                <strong data-i18n="compat.tablet.title">Android 4.1 o superior (API 16+)</strong>
+                <p data-i18n="compat.tablet.body">App nativa. Probada físicamente en Android 4.1; el resto de versiones ≥ 4.1 son compatibles en teoría y no todas están verificadas.</p>
+              </dd>
+            </div>
+            <div class="spec-row">
+              <dt>
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-windows"></use></svg>
+                <span data-i18n="compat.pc.label">PC</span>
+              </dt>
+              <dd>
+                <strong data-i18n="compat.pc.title">Windows 10 u 11, 64 bits</strong>
+                <p data-i18n="compat.pc.body">Verificado en Windows 11 x64. Tabvire Server usa WinForms y un servidor Node local; el instalador incluye Node 24.</p>
+              </dd>
+            </div>
+            <div class="spec-row">
+              <dt>
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-wifi"></use></svg>
+                <span data-i18n="compat.net.label">Red</span>
+              </dt>
+              <dd>
+                <strong data-i18n="compat.net.title">Misma LAN o Wi-Fi privada</strong>
+                <p data-i18n="compat.net.body">La tablet se conecta a la IPv4 privada del PC, por el puerto 8080 por defecto. Puede hacer falta permitir Tabvire Server en el firewall de red privada.</p>
+              </dd>
+            </div>
+            <div class="spec-row">
+              <dt>
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-gauge"></use></svg>
+                <span data-i18n="compat.sensors.label">Sensores (opcional)</span>
+              </dt>
+              <dd>
+                <strong data-i18n="compat.sensors.title">Temperaturas si hay fuente</strong>
+                <p data-i18n="compat.sensors.body">Se usan LibreHardwareMonitor, OpenHardwareMonitor, NVIDIA o los contadores de Windows cuando están disponibles. Sin ellos, el resto del panel sigue funcionando.</p>
+              </dd>
+            </div>
+            <div class="spec-row">
+              <dt>
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-globe"></use></svg>
+                <span data-i18n="compat.internet.label">Internet</span>
+              </dt>
+              <dd>
+                <strong data-i18n="compat.internet.title">Opcional, con matices</strong>
+                <p data-i18n="compat.internet.body">Solo hace falta para el tiempo (Open-Meteo), las noticias (Google News RSS) y la portada de respaldo (Deezer/iTunes). El control local y el Deck funcionan sin Internet.</p>
+              </dd>
+            </div>
+            <div class="spec-row">
+              <dt>
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-lock"></use></svg>
+                <span data-i18n="compat.data.label">Datos</span>
+              </dt>
+              <dd>
+                <strong data-i18n="compat.data.title">En tus dispositivos</strong>
+                <p data-i18n="compat.data.body">SharedPreferences en la tablet; logs, ejecución y configuración en la carpeta de la app en el PC. Sin cuentas, nube ni telemetría.</p>
+              </dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="limits" data-reveal>
+          <div class="limits__head">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-info"></use></svg>
+            <h3 data-i18n="compat.limits.title">Límites que conviene conocer</h3>
+          </div>
+          <ul class="limits__list">
+            <li data-i18n="compat.limits.1">No funciona por USB ni en iOS. La conexión es siempre por red local privada.</li>
+            <li data-i18n="compat.limits.2">El PC debe estar encendido y con Tabvire Server en ejecución.</li>
+            <li data-i18n="compat.limits.3">La tablet y el PC deben verse en la misma red. Redes de invitados o routers con aislamiento de clientes pueden bloquear la conexión.</li>
+            <li data-i18n="compat.limits.4">Las temperaturas solo aparecen si hay una fuente de sensores compatible disponible; no se estiman.</li>
+            <li data-i18n="compat.limits.5">Play/pausa, anterior y siguiente dependen de que el reproductor exponga esas acciones en la sesión de medios de Windows. En Spotify, la portada suele requerir el respaldo de Deezer/iTunes.</li>
+            <li data-i18n="compat.limits.6">El tiempo y las noticias no se actualizan sin Internet. El control local no necesita conexión a Internet.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section downloads" id="descargas" aria-labelledby="downloads-title">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <div class="section-head__main">
+            <p class="eyebrow" data-i18n="downloads.kicker">05 — Descargas</p>
+            <h2 id="downloads-title" data-i18n-html="downloads.title">Tabvire 3.0, <em>listo para tu escritorio.</em></h2>
+          </div>
+          <p class="section-head__lead" data-i18n="downloads.lead">Una app Android y un servidor para Windows. Elige tu sistema; el resto lo pone la red local.</p>
+        </header>
+
+        <div class="download-layout">
+          <div class="release-hero" data-reveal>
+            <p class="release-hero__label"><span data-i18n="downloads.latest">Última versión</span><span class="release-hero__line"></span></p>
+            <div class="release-hero__version" data-release-version>3.0</div>
+            <dl class="release-hero__meta">
+              <div><dt data-i18n="downloads.releaseLabel">Fecha de publicación</dt><dd data-release-date>29 de diciembre de 2026</dd></div>
+              <div><dt data-i18n="downloads.channelLabel">Canal</dt><dd data-i18n="downloads.channelValue">Estable</dd></div>
+            </dl>
+
+            <div class="release-hero__status">
+              <span class="status-pill status-pill--pending" data-release-pending><i></i><span data-i18n="common.pendingRelease">Pendiente de publicar</span></span>
+              <span class="status-pill status-pill--ready" data-release-ready hidden><i></i><span data-i18n="common.available">Disponible</span></span>
+            </div>
+
+            <p class="release-hero__note" data-release-pending data-i18n="downloads.pendingNote">Las descargas aún no están publicadas. Estarán disponibles cuando el proyecto tenga un repositorio público de GitHub Releases con los archivos adjuntos.</p>
+
+            <div class="release-hero__actions">
+              <a class="btn btn--ghost btn--sm" data-github-href="latest" href="#" target="_blank" rel="noopener noreferrer" hidden>
+                <span data-i18n="downloads.githubBtn">Ver GitHub Releases</span>
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-external"></use></svg>
+              </a>
+              <span class="btn btn--ghost btn--sm is-disabled" data-github-pending aria-disabled="true" title="Pendiente de publicar" data-i18n-title="common.pendingRelease">
+                <span data-i18n="downloads.githubBtn">Ver GitHub Releases</span>
+                <span class="pending-pill" data-i18n="nav.pending">Pendiente</span>
+              </span>
+              <a class="text-link" href="#changelog">
+                <span data-i18n="downloads.viewChangelog">Ver changelog</span>
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-down"></use></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="download-cards">
+            <article class="download-card" data-reveal>
+              <div class="download-card__head">
+                <span class="download-card__icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-tablet"></use></svg></span>
+                <div>
+                  <h3 data-i18n="downloads.apkTitle">App para la tablet</h3>
+                  <p data-i18n="downloads.apkDesc">APK nativo para Android 4.1 o superior. Versión 3.0, versionCode 29.</p>
+                </div>
+              </div>
+
+              <div class="download-card__file">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"></use></svg>
+                <code>Tabvire.apk</code>
+                <span class="status-pill status-pill--pending" data-release-pending><i></i><span data-i18n="common.pendingRelease">Pendiente de publicar</span></span>
+                <span class="status-pill status-pill--ready" data-release-ready hidden><i></i><span data-i18n="common.available">Disponible</span></span>
+              </div>
+
+              <dl class="file-facts">
+                <div><dt data-i18n="downloads.versionLabel">Versión</dt><dd data-file-version="android">3.0</dd></div>
+                <div><dt data-i18n="downloads.sizeLabel">Tamaño</dt><dd data-file-size="android">1,8 MB</dd></div>
+                <div class="file-facts__wide"><dt data-i18n="downloads.shaLabel">SHA-256</dt><dd><code class="hash" data-file-sha="android">f6e318152565c192505c7431b8434e46dd49b330098a5d87db2c7daf207ee74a</code></dd></div>
+              </dl>
+
+              <a class="btn btn--primary btn--block" data-download-href="android" href="#" target="_blank" rel="noopener noreferrer" hidden>
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg>
+                <span data-i18n="downloads.apkBtn">Descargar Tabvire.apk</span>
+              </a>
+              <span class="btn btn--primary btn--block is-disabled" data-download-pending="android" aria-disabled="true">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg>
+                <span data-i18n="common.pendingRelease">Pendiente de publicar</span>
+              </span>
+            </article>
+
+            <article class="download-card" data-reveal>
+              <div class="download-card__head">
+                <span class="download-card__icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-monitor"></use></svg></span>
+                <div>
+                  <h3 data-i18n="downloads.exeTitle">Servidor para el PC</h3>
+                  <p data-i18n="downloads.exeDesc">Tabvire Server 3.0 para Windows 10/11 x64. Incluye Node 24 y sirve el APK de la app a la tablet.</p>
+                </div>
+              </div>
+
+              <div class="download-card__file">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"></use></svg>
+                <code>Tabvire-Setup.exe</code>
+                <span class="status-pill status-pill--pending" data-release-pending><i></i><span data-i18n="common.pendingRelease">Pendiente de publicar</span></span>
+                <span class="status-pill status-pill--ready" data-release-ready hidden><i></i><span data-i18n="common.available">Disponible</span></span>
+              </div>
+
+              <dl class="file-facts">
+                <div><dt data-i18n="downloads.versionLabel">Versión</dt><dd data-file-version="windows">3.0</dd></div>
+                <div><dt data-i18n="downloads.sizeLabel">Tamaño</dt><dd data-file-size="windows">35,7 MB</dd></div>
+                <div class="file-facts__wide"><dt data-i18n="downloads.shaLabel">SHA-256</dt><dd><code class="hash" data-file-sha="windows">b94ab51e120d9e611245207a170e0a338c031cc84638d059c84f5a6637325c43</code></dd></div>
+              </dl>
+
+              <a class="btn btn--primary btn--block" data-download-href="windows" href="#" target="_blank" rel="noopener noreferrer" hidden>
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg>
+                <span data-i18n="downloads.exeBtn">Descargar Tabvire-Setup.exe</span>
+              </a>
+              <span class="btn btn--primary btn--block is-disabled" data-download-pending="windows" aria-disabled="true">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg>
+                <span data-i18n="common.pendingRelease">Pendiente de publicar</span>
+              </span>
+            </article>
+          </div>
+        </div>
+
+        <div class="install" data-reveal>
+          <div class="install__head">
+            <p class="eyebrow" data-i18n="downloads.installKicker">Instalación</p>
+            <h3 data-i18n="downloads.installTitle">Instalación, paso a paso.</h3>
+          </div>
+          <div class="install__grid">
+            <div class="install__col">
+              <h4><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-tablet"></use></svg><span data-i18n="downloads.androidInstallTitle">En la tablet</span></h4>
+              <ol>
+                <li data-i18n="downloads.android.1">Descarga Tabvire.apk cuando esté disponible y ábrelo en la tablet.</li>
+                <li data-i18n="downloads.android.2">Si Android lo pide, permite instalar apps desde esa fuente y confirma la instalación.</li>
+                <li data-i18n="downloads.android.3">Abre Tabvire con el PC encendido y ambos en la misma red privada.</li>
+                <li data-i18n="downloads.android.4">Si la conexión se corta, la app lo reintenta cada 4 segundos.</li>
+              </ol>
+            </div>
+            <div class="install__col">
+              <h4><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-monitor"></use></svg><span data-i18n="downloads.windowsInstallTitle">En el PC</span></h4>
+              <ol>
+                <li data-i18n="downloads.windows.1">Ejecuta Tabvire-Setup.exe cuando esté disponible.</li>
+                <li data-i18n="downloads.windows.2">Sigue el asistente. Node 24 va incluido: no instales nada aparte.</li>
+                <li data-i18n="downloads.windows.3">Abre Tabvire Server y permite el acceso solo en redes privadas si el firewall pregunta.</li>
+                <li data-i18n="downloads.windows.4">Comprueba la IPv4 privada y el puerto 8080. Personaliza tus accesos desde «Personalizar Deck».</li>
+              </ol>
+            </div>
+          </div>
+          <p class="install__hint" data-i18n="downloads.installHint">No hay tienda de apps de por medio: son dos archivos y una red privada. La guía ampliada está justo debajo.</p>
+        </div>
+
+        <div class="changelog" id="changelog" data-reveal>
+          <div class="changelog__head">
+            <div>
+              <p class="eyebrow" data-i18n="downloads.changelogKicker">Changelog</p>
+              <h3 data-i18n="downloads.changelogTitle">Cambios de la versión 3.0</h3>
+            </div>
+            <span class="log-tag">v3.0.0 <span>·</span> <span data-release-date>29 de diciembre de 2026</span></span>
+          </div>
+          <div class="log">
+            <div class="log__intro">
+              <h4 data-i18n="downloads.logTitle">Nueva identidad. La misma base funcional.</h4>
+              <p data-i18n="downloads.logIntro">Tabvire 3.0 es la primera versión con la marca definitiva. La app para tablet, el servidor y el instalador de Windows pasan a llamarse Tabvire, sin perder las funciones que ya estaban en la etapa 2.25.</p>
+            </div>
+            <div class="log__groups">
+              <div>
+                <h5 data-i18n="downloads.log30Title">En 3.0</h5>
+                <ul class="tick-list">
+                  <li data-i18n="downloads.log30.1">Nueva marca Tabvire en la app Android, Tabvire Server y el instalador.</li>
+                  <li data-i18n="downloads.log30.2">APK Tabvire 3.0 (versionCode 29) y Tabvire Server 3.0.</li>
+                  <li data-i18n="downloads.log30.3">Instalador de Windows con Node 24 incluido.</li>
+                  <li data-i18n="downloads.log30.4">Actualización de la app en línea desde el servidor, con version.json, SHA-256, mismo applicationId y misma clave de firma.</li>
+                </ul>
+              </div>
+              <div>
+                <h5 data-i18n="downloads.log225Title">Base funcional que viene de 2.25</h5>
+                <ul class="tick-list">
+                  <li data-i18n="downloads.log225.1">Reloj y fecha de siete segmentos, tiempo Open-Meteo con previsión de 7 días y noticias de MMA, UFC y boxeo.</li>
+                  <li data-i18n="downloads.log225.2">Gauges de CPU, GPU y RAM con historial de 30 muestras, nombre de GPU, VRAM, disco, red y temperaturas opcionales.</li>
+                  <li data-i18n="downloads.log225.3">Tarjeta multimedia con portada, controles, progreso, silencio por app y volumen maestro con OSD.</li>
+                  <li data-i18n="downloads.log225.4">Deck de 32 slots, lanzamiento de apps y URLs, silencio por tile y configuración desde «Personalizar Deck».</li>
+                  <li data-i18n="downloads.log225.5">Gestos de deslizamiento, rail PC / Noticias / Mes, paneles animados y conexión local con reintento cada 4 s.</li>
+                  <li data-i18n="downloads.log225.6">Interfaz en español e inglés, con los datos guardados solo en la tablet y en el PC.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section docs" id="documentacion" aria-labelledby="docs-title">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <div class="section-head__main">
+            <p class="eyebrow" data-i18n="docs.kicker">06 — Guía</p>
+            <h2 id="docs-title" data-i18n-html="docs.title">De la caja a tu <em>escritorio.</em></h2>
+          </div>
+          <p class="section-head__lead" data-i18n="docs.lead">Instalación, conexión, firewall, tiempo, multimedia y actualizaciones, explicado sin rodeos.</p>
+        </header>
+
+        <div class="docs-shell" data-reveal>
+          <div class="docs__tabs" role="tablist" aria-label="Temas de la guía" data-i18n-aria-label="docs.tabsLabel">
+            <button class="docs__tab is-active" type="button" role="tab" id="docs-tab-install" aria-selected="true" aria-controls="docs-panel-install" tabindex="0" data-docs-tab="install"><span class="docs__tab-num">01</span><span data-i18n="docs.tab.install">Instalación</span></button>
+            <button class="docs__tab" type="button" role="tab" id="docs-tab-connect" aria-selected="false" aria-controls="docs-panel-connect" tabindex="-1" data-docs-tab="connect"><span class="docs__tab-num">02</span><span data-i18n="docs.tab.connect">Primera conexión</span></button>
+            <button class="docs__tab" type="button" role="tab" id="docs-tab-firewall" aria-selected="false" aria-controls="docs-panel-firewall" tabindex="-1" data-docs-tab="firewall"><span class="docs__tab-num">03</span><span data-i18n="docs.tab.firewall">Firewall</span></button>
+            <button class="docs__tab" type="button" role="tab" id="docs-tab-network" aria-selected="false" aria-controls="docs-panel-network" tabindex="-1" data-docs-tab="network"><span class="docs__tab-num">04</span><span data-i18n="docs.tab.network">IP y puerto</span></button>
+            <button class="docs__tab" type="button" role="tab" id="docs-tab-weather" aria-selected="false" aria-controls="docs-panel-weather" tabindex="-1" data-docs-tab="weather"><span class="docs__tab-num">05</span><span data-i18n="docs.tab.weather">Tiempo</span></button>
+            <button class="docs__tab" type="button" role="tab" id="docs-tab-media" aria-selected="false" aria-controls="docs-panel-media" tabindex="-1" data-docs-tab="media"><span class="docs__tab-num">06</span><span data-i18n="docs.tab.media">Multimedia</span></button>
+            <button class="docs__tab" type="button" role="tab" id="docs-tab-updates" aria-selected="false" aria-controls="docs-panel-updates" tabindex="-1" data-docs-tab="updates"><span class="docs__tab-num">07</span><span data-i18n="docs.tab.updates">Actualizaciones</span></button>
+            <button class="docs__tab" type="button" role="tab" id="docs-tab-trouble" aria-selected="false" aria-controls="docs-panel-trouble" tabindex="-1" data-docs-tab="trouble"><span class="docs__tab-num">08</span><span data-i18n="docs.tab.trouble">Problemas</span></button>
+          </div>
+
+          <div class="docs__panels">
+            <section class="docs__panel is-active" id="docs-panel-install" role="tabpanel" aria-labelledby="docs-tab-install" tabindex="0" data-docs-panel="install">
+              <div class="docs__layout">
+                <div class="docs__content">
+                  <h3 data-i18n="docs.install.title">Dos instalaciones, un mismo sistema.</h3>
+                  <p class="docs__intro" data-i18n="docs.install.intro">Tabvire tiene dos piezas: la app nativa de la tablet y Tabvire Server en el PC. Instala primero el servidor para que la tablet tenga con quién hablar.</p>
+                  <div class="docs__two">
+                    <div>
+                      <h4><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-tablet"></use></svg><span data-i18n="docs.install.androidTitle">En la tablet</span></h4>
+                      <ol class="doc-steps">
+                        <li data-i18n="docs.install.android.1">Copia Tabvire.apk a la tablet y ábrelo desde el gestor de archivos o la descarga.</li>
+                        <li data-i18n="docs.install.android.2">Si Android lo solicita, activa la instalación desde esa fuente y confirma.</li>
+                        <li data-i18n="docs.install.android.3">Abre Tabvire. La app necesita Android 4.1 o superior y una red privada compartida con el PC.</li>
+                      </ol>
+                    </div>
+                    <div>
+                      <h4><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-monitor"></use></svg><span data-i18n="docs.install.windowsTitle">En el PC</span></h4>
+                      <ol class="doc-steps">
+                        <li data-i18n="docs.install.windows.1">Ejecuta Tabvire-Setup.exe y completa el asistente. Node 24 se instala con la aplicación.</li>
+                        <li data-i18n="docs.install.windows.2">Abre Tabvire Server. Si el firewall pregunta, permite solo redes privadas.</li>
+                        <li data-i18n="docs.install.windows.3">Deja el equipo encendido. El servidor usará tu IPv4 privada y el puerto 8080 por defecto.</li>
+                      </ol>
+                    </div>
+                  </div>
+                </div>
+                <aside class="docs__aside" aria-label="En resumen" data-i18n-aria-label="docs.asideTitle">
+                  <h4 data-i18n="docs.asideTitle">En resumen</h4>
+                  <dl class="doc-facts">
+                    <div><dt data-i18n="docs.install.fact1.t">Tablet</dt><dd data-i18n="docs.install.fact1.d">Android 4.1 o superior</dd></div>
+                    <div><dt data-i18n="docs.install.fact2.t">PC</dt><dd data-i18n="docs.install.fact2.d">Windows 10/11 x64</dd></div>
+                    <div><dt data-i18n="docs.install.fact3.t">Node 24</dt><dd data-i18n="docs.install.fact3.d">Incluido en el instalador</dd></div>
+                    <div><dt data-i18n="docs.install.fact4.t">Dependencias</dt><dd data-i18n="docs.install.fact4.d">Ninguna que instalar a mano</dd></div>
+                  </dl>
+                  <p class="doc-callout" data-i18n="docs.install.callout">No necesitas una cuenta ni una suscripción para usar Tabvire. Si la release aún no está publicada, los botones de descarga aparecerán desactivados.</p>
+                </aside>
+              </div>
+            </section>
+
+            <section class="docs__panel" id="docs-panel-connect" role="tabpanel" aria-labelledby="docs-tab-connect" tabindex="0" data-docs-panel="connect" hidden>
+              <div class="docs__layout">
+                <div class="docs__content">
+                  <h3 data-i18n="docs.connect.title">La misma red lo es todo.</h3>
+                  <p class="docs__intro" data-i18n="docs.connect.intro">No hay nube de Tabvire ni emparejamiento por Internet. La tablet y el PC tienen que estar encendidos y verse dentro de tu red privada.</p>
+                  <ol class="doc-steps">
+                    <li data-i18n="docs.connect.step1">Enciende el PC, abre Tabvire Server y comprueba que sigue en ejecución.</li>
+                    <li data-i18n="docs.connect.step2">Conecta la tablet a la misma Wi-Fi o LAN privada que el PC. Evita la red de invitados.</li>
+                    <li data-i18n="docs.connect.step3">Abre Tabvire en la tablet. La app se comunica con la IPv4 privada del PC en el puerto 8080 por defecto.</li>
+                    <li data-i18n="docs.connect.step4">Si el servidor aún no está listo, la app reintenta la conexión cada 4 segundos. No hace falta reiniciar nada.</li>
+                  </ol>
+                </div>
+                <aside class="docs__aside" aria-label="En resumen" data-i18n-aria-label="docs.asideTitle">
+                  <h4 data-i18n="docs.asideTitle">En resumen</h4>
+                  <dl class="doc-facts">
+                    <div><dt data-i18n="docs.connect.fact1.t">Puerto</dt><dd data-i18n="docs.connect.fact1.d">8080 por defecto</dd></div>
+                    <div><dt data-i18n="docs.connect.fact2.t">Reintento</dt><dd data-i18n="docs.connect.fact2.d">Cada 4 segundos</dd></div>
+                    <div><dt data-i18n="docs.connect.fact3.t">Dirección</dt><dd data-i18n="docs.connect.fact3.d">IPv4 privada del PC</dd></div>
+                    <div><dt data-i18n="docs.connect.fact4.t">USB</dt><dd data-i18n="docs.connect.fact4.d">No se usa</dd></div>
+                  </dl>
+                  <p class="doc-callout" data-i18n="docs.connect.callout">Si el PC se apaga o cambia de red, la tablet perderá la conexión y volverá a intentarlo cada 4 segundos.</p>
+                </aside>
+              </div>
+            </section>
+
+            <section class="docs__panel" id="docs-panel-firewall" role="tabpanel" aria-labelledby="docs-tab-firewall" tabindex="0" data-docs-panel="firewall" hidden>
+              <div class="docs__layout">
+                <div class="docs__content">
+                  <h3 data-i18n="docs.firewall.title">Deja pasar solo a tu red privada.</h3>
+                  <p class="docs__intro" data-i18n="docs.firewall.intro">Windows puede pedir permiso la primera vez que se abre Tabvire Server. Ese permiso es local: no abre nada a Internet.</p>
+                  <ol class="doc-steps">
+                    <li data-i18n="docs.firewall.step1">Si aparece un aviso del firewall, marca Red privada. No hace falta marcar Red pública.</li>
+                    <li data-i18n="docs.firewall.step2">Abre «Permitir una aplicación a través del firewall de Windows Defender» y busca Tabvire Server (o el proceso que haya mostrado el aviso).</li>
+                    <li data-i18n="docs.firewall.step3">Activa solo la casilla de Red privada y guarda los cambios.</li>
+                    <li data-i18n="docs.firewall.step4">Comprueba que el perfil de tu Wi-Fi es Privado: Configuración › Red e Internet › Wi-Fi › Propiedades.</li>
+                    <li data-i18n="docs.firewall.step5">Vuelve a abrir Tabvire en la tablet. Si el servidor ya estaba en marcha, la app se reconecta sola en unos segundos.</li>
+                  </ol>
+                </div>
+                <aside class="docs__aside" aria-label="En resumen" data-i18n-aria-label="docs.asideTitle">
+                  <h4 data-i18n="docs.asideTitle">En resumen</h4>
+                  <dl class="doc-facts">
+                    <div><dt data-i18n="docs.firewall.fact1.t">Red permitida</dt><dd data-i18n="docs.firewall.fact1.d">Privada</dd></div>
+                    <div><dt data-i18n="docs.firewall.fact2.t">Red pública</dt><dd data-i18n="docs.firewall.fact2.d">No</dd></div>
+                    <div><dt data-i18n="docs.firewall.fact3.t">Router</dt><dd data-i18n="docs.firewall.fact3.d">Sin reenvío de puertos</dd></div>
+                    <div><dt data-i18n="docs.firewall.fact4.t">Firewall</dt><dd data-i18n="docs.firewall.fact4.d">No lo desactives</dd></div>
+                  </dl>
+                  <p class="doc-callout" data-i18n="docs.firewall.callout">Si aparece Node.js en el aviso, aplícale el mismo criterio: solo red privada. No desactives el firewall para «probar».</p>
+                </aside>
+              </div>
+            </section>
+
+            <section class="docs__panel" id="docs-panel-network" role="tabpanel" aria-labelledby="docs-tab-network" tabindex="0" data-docs-panel="network" hidden>
+              <div class="docs__layout">
+                <div class="docs__content">
+                  <h3 data-i18n="docs.network.title">Una IPv4 privada y el puerto 8080.</h3>
+                  <p class="docs__intro" data-i18n="docs.network.intro">Tabvire Server escucha en la IPv4 privada del PC y usa el puerto 8080 por defecto. No hay que tocar el router ni abrir puertos hacia Internet.</p>
+                  <ol class="doc-steps">
+                    <li data-i18n="docs.network.step1">En el PC, abre una terminal y ejecuta <code>ipconfig</code>. Anota la IPv4 del adaptador que compartes con la tablet (Wi-Fi o Ethernet).</li>
+                    <li data-i18n="docs.network.step2">La dirección debe ser privada, la de tu red doméstica, nunca la IP pública que ve Internet.</li>
+                    <li data-i18n="docs.network.step3">Comprueba que el puerto 8080 no está ocupado por otro programa. Si cambias el puerto del servidor, usa el mismo en la tablet.</li>
+                    <li data-i18n="docs.network.step4">Evita redes de invitados y funciones de aislamiento de clientes: impiden que dos dispositivos de la misma Wi-Fi se vean.</li>
+                    <li data-i18n="docs.network.step5">Si el router cambia a menudo la IP del PC, reserva una dirección fija para él en el DHCP del router. Así no tendrás que volver a ajustar la conexión.</li>
+                  </ol>
+                </div>
+                <aside class="docs__aside" aria-label="En resumen" data-i18n-aria-label="docs.asideTitle">
+                  <h4 data-i18n="docs.asideTitle">En resumen</h4>
+                  <dl class="doc-facts">
+                    <div><dt data-i18n="docs.network.fact1.t">Puerto</dt><dd data-i18n="docs.network.fact1.d">8080 por defecto</dd></div>
+                    <div><dt data-i18n="docs.network.fact2.t">Dirección</dt><dd data-i18n="docs.network.fact2.d">IPv4 privada del PC</dd></div>
+                    <div><dt data-i18n="docs.network.fact3.t">Port forwarding</dt><dd data-i18n="docs.network.fact3.d">No</dd></div>
+                    <div><dt data-i18n="docs.network.fact4.t">Invitados</dt><dd data-i18n="docs.network.fact4.d">Evitar redes y aislamiento</dd></div>
+                  </dl>
+                  <p class="doc-callout" data-i18n="docs.network.callout">¿La tablet navega por Internet pero no conecta con el PC? Suele ser una red de invitados, aislamiento de clientes o una IP de PC incorrecta.</p>
+                </aside>
+              </div>
+            </section>
+
+            <section class="docs__panel" id="docs-panel-weather" role="tabpanel" aria-labelledby="docs-tab-weather" tabindex="0" data-docs-panel="weather" hidden>
+              <div class="docs__layout">
+                <div class="docs__content">
+                  <h3 data-i18n="docs.weather.title">Open-Meteo, sin clave API.</h3>
+                  <p class="docs__intro" data-i18n="docs.weather.intro">El tiempo y la previsión de 7 días llegan de Open-Meteo. La ubicación por defecto es [location removed]. Todavía no hay un ajuste visual para cambiarla.</p>
+                  <ol class="doc-steps">
+                    <li data-i18n-html="docs.weather.step1">Para usar otra ubicación, inicia la app con los argumentos avanzados <code>--latitude</code> y <code>--longitude</code>, en grados decimales.</li>
+                    <li data-i18n-html="docs.weather.step2">Ejemplo: <code>--latitude 41.3874 --longitude 2.1686</code> (Barcelona). Las latitudes al sur y las longitudes al oeste se escriben en negativo.</li>
+                    <li data-i18n="docs.weather.step3">Desliza a la izquierda sobre el tiempo en vivo para abrir la previsión de 7 días. La vista actual se oculta y la previsión no lleva fondo de tarjeta; desliza a la derecha para volver.</li>
+                  </ol>
+                </div>
+                <aside class="docs__aside" aria-label="En resumen" data-i18n-aria-label="docs.asideTitle">
+                  <h4 data-i18n="docs.asideTitle">En resumen</h4>
+                  <dl class="doc-facts">
+                    <div><dt data-i18n="docs.weather.fact1.t">Proveedor</dt><dd>Open-Meteo</dd></div>
+                    <div><dt data-i18n="docs.weather.fact2.t">Ubicación</dt><dd>[location removed]</dd></div>
+                    <div><dt data-i18n="docs.weather.fact3.t">Cambio</dt><dd><code>--latitude</code> <code>--longitude</code></dd></div>
+                    <div><dt data-i18n="docs.weather.fact4.t">Clave API</dt><dd data-i18n="docs.weather.fact4.d">No necesita</dd></div>
+                  </dl>
+                  <p class="doc-callout" data-i18n="docs.weather.callout">Sin Internet, el tiempo no puede actualizarse. El resto del panel local sigue funcionando.</p>
+                </aside>
+              </div>
+            </section>
+
+            <section class="docs__panel" id="docs-panel-media" role="tabpanel" aria-labelledby="docs-tab-media" tabindex="0" data-docs-panel="media" hidden>
+              <div class="docs__layout">
+                <div class="docs__content">
+                  <h3 data-i18n="docs.media.title">Lo que suena en Windows, en tu tablet.</h3>
+                  <p class="docs__intro" data-i18n="docs.media.intro">La tarjeta multimedia lee la sesión de medios de Windows. Muestra lo que el reproductor expone y envía las órdenes que ese reproductor admite.</p>
+                  <ol class="doc-steps">
+                    <li data-i18n="docs.media.step1">Empieza a reproducir en una app que publique una sesión de medios de Windows. La tarjeta mostrará título, artista, progreso, posición y duración.</li>
+                    <li data-i18n="docs.media.step2">Play/pausa, anterior y siguiente solo aparecen o responden si la sesión expone esas acciones. Si un botón no hace nada, prueba con otro reproductor.</li>
+                    <li data-i18n="docs.media.step3">La portada se toma de la miniatura de la sesión. Si no está disponible, Tabvire la busca en Deezer o iTunes. Spotify suele necesitar ese respaldo.</li>
+                    <li data-i18n="docs.media.step4">El chip de una app silencia su sesión de audio de Windows. La app debe tener una sesión activa en ese momento.</li>
+                    <li data-i18n="docs.media.step5">El volumen maestro sube o baja en pasos del 5 % y muestra un aviso OSD con el porcentaje.</li>
+                  </ol>
+                </div>
+                <aside class="docs__aside" aria-label="En resumen" data-i18n-aria-label="docs.asideTitle">
+                  <h4 data-i18n="docs.asideTitle">En resumen</h4>
+                  <dl class="doc-facts">
+                    <div><dt data-i18n="docs.media.fact1.t">Fuente</dt><dd data-i18n="docs.media.fact1.d">Sesión de medios de Windows</dd></div>
+                    <div><dt data-i18n="docs.media.fact2.t">Portada</dt><dd data-i18n="docs.media.fact2.d">Miniatura o Deezer/iTunes</dd></div>
+                    <div><dt data-i18n="docs.media.fact3.t">Silencio</dt><dd data-i18n="docs.media.fact3.d">Por app</dd></div>
+                    <div><dt data-i18n="docs.media.fact4.t">Volumen maestro</dt><dd data-i18n="docs.media.fact4.d">±5 % con OSD</dd></div>
+                  </dl>
+                  <p class="doc-callout" data-i18n="docs.media.callout">Si el reproductor cambia de título y la tablet no se entera, comprueba que sigue teniendo una sesión de medios activa.</p>
+                </aside>
+              </div>
+            </section>
+
+            <section class="docs__panel" id="docs-panel-updates" role="tabpanel" aria-labelledby="docs-tab-updates" tabindex="0" data-docs-panel="updates" hidden>
+              <div class="docs__layout">
+                <div class="docs__content">
+                  <h3 data-i18n="docs.updates.title">APK en línea, con verificación.</h3>
+                  <p class="docs__intro" data-i18n="docs.updates.intro">Las actualizaciones de la app viajan por la misma conexión local, desde Tabvire Server. No hay tienda de apps de por medio.</p>
+                  <ol class="doc-steps">
+                    <li data-i18n="docs.updates.step1">Cuando el servidor publica una versión nueva, la app consulta version.json y descarga el APK en línea.</li>
+                    <li data-i18n="docs.updates.step2">Antes de instalar, comprueba el SHA-256 del archivo. La actualización mantiene el mismo applicationId y la misma clave de firma.</li>
+                    <li data-i18n="docs.updates.step3">Tabvire Server se actualiza por separado con Tabvire-Setup.exe. Tus datos de configuración se quedan en la carpeta de la app.</li>
+                    <li data-i18n="docs.updates.step4">La release pública aún está pendiente de publicación; hasta entonces no hay descargas desde esta web.</li>
+                  </ol>
+                </div>
+                <aside class="docs__aside" aria-label="En resumen" data-i18n-aria-label="docs.asideTitle">
+                  <h4 data-i18n="docs.asideTitle">En resumen</h4>
+                  <dl class="doc-facts">
+                    <div><dt data-i18n="docs.updates.fact1.t">Manifiesto</dt><dd>version.json</dd></div>
+                    <div><dt data-i18n="docs.updates.fact2.t">Integridad</dt><dd>SHA-256</dd></div>
+                    <div><dt data-i18n="docs.updates.fact3.t">Firma</dt><dd data-i18n="docs.updates.fact3.d">Misma aplicación y clave</dd></div>
+                    <div><dt data-i18n="docs.updates.fact4.t">Servidor</dt><dd data-i18n="docs.updates.fact4.d">Instalador .exe</dd></div>
+                  </dl>
+                  <p class="doc-callout" data-i18n="docs.updates.callout">No hay releases públicas todavía. Cuando se publiquen, esta web mostrará el tamaño y el SHA-256 reales desde release.json.</p>
+                </aside>
+              </div>
+            </section>
+
+            <section class="docs__panel" id="docs-panel-trouble" role="tabpanel" aria-labelledby="docs-tab-trouble" tabindex="0" data-docs-panel="trouble" hidden>
+              <div class="docs__layout">
+                <div class="docs__content">
+                  <h3 data-i18n="docs.trouble.title">Cuando algo no conecta.</h3>
+                  <p class="docs__intro" data-i18n="docs.trouble.intro">Casi todos los problemas son de red, firewall o una app que no expone datos. Empieza por lo básico y ve hacia abajo.</p>
+                  <div class="trouble-list">
+                    <div class="trouble-item">
+                      <h4 data-i18n="docs.trouble.t1.title">La tablet no encuentra el PC</h4>
+                      <p data-i18n="docs.trouble.t1.body">Confirma que el PC está encendido, Tabvire Server abierto y ambos en la misma red privada. Revisa la IPv4 y el puerto 8080, permite el firewall en red privada y evita redes de invitados. La app reintenta cada 4 segundos.</p>
+                    </div>
+                    <div class="trouble-item">
+                      <h4 data-i18n="docs.trouble.t2.title">No aparecen temperaturas</h4>
+                      <p data-i18n="docs.trouble.t2.body">No hay una fuente de sensores compatible activa. Abre o instala LibreHardwareMonitor u OpenHardwareMonitor, o usa los contadores NVIDIA o de Windows disponibles. El resto de gauges no depende de esto.</p>
+                    </div>
+                    <div class="trouble-item">
+                      <h4 data-i18n="docs.trouble.t3.title">La portada no carga o los botones no responden</h4>
+                      <p data-i18n="docs.trouble.t3.body">La portada de respaldo necesita Internet; Spotify a menudo cae en Deezer/iTunes. Los botones dependen de que el reproductor exponga acciones en su sesión de medios de Windows.</p>
+                    </div>
+                    <div class="trouble-item">
+                      <h4 data-i18n="docs.trouble.t4.title">No hay tiempo ni noticias</h4>
+                      <p data-i18n="docs.trouble.t4.body">Ambos necesitan Internet. Comprueba la conexión del PC y, si usas una ubicación personalizada, los argumentos --latitude y --longitude.</p>
+                    </div>
+                    <div class="trouble-item">
+                      <h4 data-i18n="docs.trouble.t5.title">El firewall sigue bloqueando</h4>
+                      <p data-i18n="docs.trouble.t5.body">Revisa que Tabvire Server (o Node.js) tenga Red privada permitida y que el perfil de la Wi-Fi sea Privado. No abras el puerto 8080 al router ni desactives el firewall.</p>
+                    </div>
+                  </div>
+                </div>
+                <aside class="docs__aside" aria-label="En resumen" data-i18n-aria-label="docs.asideTitle">
+                  <h4 data-i18n="docs.asideTitle">En resumen</h4>
+                  <dl class="doc-facts">
+                    <div><dt data-i18n="docs.trouble.fact1.t">Primero</dt><dd data-i18n="docs.trouble.fact1.d">PC encendido y misma red</dd></div>
+                    <div><dt data-i18n="docs.trouble.fact2.t">Después</dt><dd data-i18n="docs.trouble.fact2.d">Firewall en red privada</dd></div>
+                    <div><dt data-i18n="docs.trouble.fact3.t">Siempre</dt><dd data-i18n="docs.trouble.fact3.d">Puerto 8080</dd></div>
+                    <div><dt data-i18n="docs.trouble.fact4.t">Nunca</dt><dd data-i18n="docs.trouble.fact4.d">Port forwarding</dd></div>
+                  </dl>
+                  <p class="doc-callout" data-i18n="docs.trouble.callout">La app reintenta cada 4 segundos. Espera un poco antes de cambiar ajustes y haz un cambio cada vez.</p>
+                </aside>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq__grid">
+        <div class="faq__intro" data-reveal>
+          <p class="eyebrow" data-i18n="faq.kicker">07 — Preguntas frecuentes</p>
+          <h2 id="faq-title" data-i18n-html="faq.title">Antes de darle una <em>segunda vida.</em></h2>
+          <p data-i18n="faq.lead">Lo que conviene saber antes de instalar Tabvire en una tablet y un PC.</p>
+          <a class="text-link" href="#documentacion">
+            <span data-i18n="faq.more">Consultar la guía paso a paso</span>
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </div>
+
+        <div class="accordion" data-accordion data-reveal>
+          <div class="accordion__item is-open">
+            <h3 class="accordion__heading"><button class="accordion__trigger" type="button" id="faq-q1" aria-expanded="true" aria-controls="faq-a1"><span data-i18n="faq.q1">¿Qué es Tabvire?</span><span class="accordion__icon" aria-hidden="true"></span></button></h3>
+            <div class="accordion__panel" id="faq-a1" role="region" aria-labelledby="faq-q1"><p data-i18n="faq.a1">Tabvire es un sistema de dos piezas: una app nativa para tablets Android y Tabvire Server para Windows. Juntas convierten la tablet en una pantalla secundaria de tu escritorio con reloj, tiempo, noticias, monitorización del PC y control multimedia.</p></div>
+          </div>
+          <div class="accordion__item">
+            <h3 class="accordion__heading"><button class="accordion__trigger" type="button" id="faq-q2" aria-expanded="false" aria-controls="faq-a2"><span data-i18n="faq.q2">¿Funciona por USB?</span><span class="accordion__icon" aria-hidden="true"></span></button></h3>
+            <div class="accordion__panel" id="faq-a2" role="region" aria-labelledby="faq-q2" hidden><p data-i18n="faq.a2">No. Tabvire no usa USB: la tablet y el PC tienen que estar en la misma red LAN o Wi-Fi privada. No hay que conectar ningún cable entre ambos.</p></div>
+          </div>
+          <div class="accordion__item">
+            <h3 class="accordion__heading"><button class="accordion__trigger" type="button" id="faq-q3" aria-expanded="false" aria-controls="faq-a3"><span data-i18n="faq.q3">¿Sirve cualquier tablet antigua?</span><span class="accordion__icon" aria-hidden="true"></span></button></h3>
+            <div class="accordion__panel" id="faq-a3" role="region" aria-labelledby="faq-q3" hidden><p data-i18n="faq.a3">Sirve una tablet con Android 4.1 o superior (API 16+). La app se probó físicamente en Android 4.1; otras versiones a partir de 4.1 son compatibles en teoría, aunque no todas están verificadas. Una tablet con Android anterior a 4.1 no es compatible.</p></div>
+          </div>
+          <div class="accordion__item">
+            <h3 class="accordion__heading"><button class="accordion__trigger" type="button" id="faq-q4" aria-expanded="false" aria-controls="faq-a4"><span data-i18n="faq.q4">¿Necesito conexión a Internet?</span><span class="accordion__icon" aria-hidden="true"></span></button></h3>
+            <div class="accordion__panel" id="faq-a4" role="region" aria-labelledby="faq-q4" hidden><p data-i18n="faq.a4">Solo para el tiempo de Open-Meteo, los titulares de Google News RSS y la búsqueda de portada de respaldo en Deezer o iTunes. El control local del PC, el Deck y el resto del panel funcionan sin salir a Internet, siempre que la tablet y el PC sigan en la misma red privada.</p></div>
+          </div>
+          <div class="accordion__item">
+            <h3 class="accordion__heading"><button class="accordion__trigger" type="button" id="faq-q5" aria-expanded="false" aria-controls="faq-a5"><span data-i18n="faq.q5">¿El PC tiene que estar encendido?</span><span class="accordion__icon" aria-hidden="true"></span></button></h3>
+            <div class="accordion__panel" id="faq-a5" role="region" aria-labelledby="faq-q5" hidden><p data-i18n="faq.a5">Sí. Tabvire Server es quien entrega los datos y ejecuta los accesos del Deck, así que el PC debe estar encendido y con el servidor abierto. Si se apaga, la tablet pierde la conexión y vuelve a intentarlo cada 4 segundos.</p></div>
+          </div>
+          <div class="accordion__item">
+            <h3 class="accordion__heading"><button class="accordion__trigger" type="button" id="faq-q6" aria-expanded="false" aria-controls="faq-a6"><span data-i18n="faq.q6">¿Cómo instalo el APK?</span><span class="accordion__icon" aria-hidden="true"></span></button></h3>
+            <div class="accordion__panel" id="faq-a6" role="region" aria-labelledby="faq-q6" hidden><p data-i18n="faq.a6">Tabvire no está en una tienda de apps. Copia Tabvire.apk a la tablet, ábrelo y, si Android lo pide, permite la instalación desde esa fuente. Hace falta Android 4.1 o superior. Cuando la release esté publicada, podrás descargarlo desde esta web.</p></div>
+          </div>
+          <div class="accordion__item">
+            <h3 class="accordion__heading"><button class="accordion__trigger" type="button" id="faq-q7" aria-expanded="false" aria-controls="faq-a7"><span data-i18n="faq.q7">¿Cómo se actualiza Tabvire?</span><span class="accordion__icon" aria-hidden="true"></span></button></h3>
+            <div class="accordion__panel" id="faq-a7" role="region" aria-labelledby="faq-q7" hidden><p data-i18n="faq.a7">La app se actualiza en línea desde Tabvire Server: consulta version.json, descarga el APK y comprueba su SHA-256. Se mantiene el mismo applicationId y la misma clave de firma para instalar sobre la versión anterior. Tabvire Server se actualiza con Tabvire-Setup.exe. Todavía no hay una release pública.</p></div>
+          </div>
+          <div class="accordion__item">
+            <h3 class="accordion__heading"><button class="accordion__trigger" type="button" id="faq-q8" aria-expanded="false" aria-controls="faq-a8"><span data-i18n="faq.q8">La tablet no conecta con el PC. ¿Qué reviso?</span><span class="accordion__icon" aria-hidden="true"></span></button></h3>
+            <div class="accordion__panel" id="faq-a8" role="region" aria-labelledby="faq-q8" hidden><p data-i18n="faq.a8">Comprueba que el PC está encendido, Tabvire Server abierto y ambos en la misma red privada. Revisa la IPv4 privada y el puerto 8080, permite Tabvire Server en el firewall para red privada y evita redes de invitados o routers con aislamiento de clientes. La app reintenta cada 4 segundos.</p></div>
+          </div>
+          <div class="accordion__item">
+            <h3 class="accordion__heading"><button class="accordion__trigger" type="button" id="faq-q9" aria-expanded="false" aria-controls="faq-a9"><span data-i18n="faq.q9">¿Qué apps de música son compatibles?</span><span class="accordion__icon" aria-hidden="true"></span></button></h3>
+            <div class="accordion__panel" id="faq-a9" role="region" aria-labelledby="faq-q9" hidden><p data-i18n="faq.a9">Las que publiquen una sesión de medios de Windows con la información y las acciones necesarias. Tabvire muestra el título y el artista que exponga el reproductor, y los botones de play/pausa, anterior y siguiente solo funcionan si esa sesión los admite. La portada sale de la miniatura de Windows o de una búsqueda en Deezer/iTunes; Spotify suele necesitar ese respaldo.</p></div>
+          </div>
+          <div class="accordion__item">
+            <h3 class="accordion__heading"><button class="accordion__trigger" type="button" id="faq-q10" aria-expanded="false" aria-controls="faq-a10"><span data-i18n="faq.q10">¿Hay que abrir puertos en el router?</span><span class="accordion__icon" aria-hidden="true"></span></button></h3>
+            <div class="accordion__panel" id="faq-a10" role="region" aria-labelledby="faq-q10" hidden><p data-i18n="faq.a10">No. Tabvire está pensado para funcionar dentro de tu red privada, con la tablet y el PC viéndose entre sí. No configures reenvío de puertos ni expongas el servidor a Internet.</p></div>
+          </div>
+          <div class="accordion__item">
+            <h3 class="accordion__heading"><button class="accordion__trigger" type="button" id="faq-q11" aria-expanded="false" aria-controls="faq-a11"><span data-i18n="faq.q11">¿Dónde se guardan mis datos?</span><span class="accordion__icon" aria-hidden="true"></span></button></h3>
+            <div class="accordion__panel" id="faq-a11" role="region" aria-labelledby="faq-q11" hidden><p data-i18n="faq.a11">En la tablet, la configuración vive en SharedPreferences. En el PC, los logs, la ejecución y la configuración se guardan en la carpeta de la aplicación. Tabvire no tiene cuentas, nube ni telemetría. Las consultas de tiempo, noticias y portada de respaldo van a Open-Meteo, Google News, Deezer o iTunes según corresponda; no se envían a ningún servidor de Tabvire.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="footer" aria-labelledby="footer-title">
+    <div class="wrap">
+      <h2 class="sr-only" id="footer-title" data-i18n="footer.title">Pie de página</h2>
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#inicio" aria-label="Tabvire — inicio" data-i18n-aria-label="brand.home">
+            <img src="assets/img/tabvire-logo.svg" alt="Tabvire" width="224" height="64" loading="lazy">
+          </a>
+          <p class="footer__slogan" data-i18n="brand.slogan">Una segunda vida para tu tablet.</p>
+          <p class="footer__blurb" data-i18n="footer.blurb">Una pantalla más para el PC que ya tienes, sin comprar otra ni depender de la nube.</p>
+        </div>
+
+        <nav class="footer__col" aria-labelledby="footer-explore">
+          <h3 id="footer-explore" data-i18n="footer.explore">Explorar</h3>
+          <ul>
+            <li><a class="footer__link" href="#funcionalidades" data-i18n="nav.features">Funcionalidades</a></li>
+            <li><a class="footer__link" href="#como-funciona" data-i18n="nav.how">Cómo funciona</a></li>
+            <li><a class="footer__link" href="#compatibilidad" data-i18n="nav.compatibility">Compatibilidad</a></li>
+            <li><a class="footer__link" href="#descargas" data-i18n="nav.downloads">Descargas</a></li>
+            <li><a class="footer__link" href="#documentacion" data-i18n="footer.docs">Guía y documentación</a></li>
+            <li><a class="footer__link" href="#changelog" data-i18n="footer.changelog">Changelog</a></li>
+            <li><a class="footer__link" href="#faq" data-i18n="footer.faq">Preguntas frecuentes</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer__col" aria-labelledby="footer-project">
+          <h3 id="footer-project" data-i18n="footer.project">Proyecto</h3>
+          <ul>
+            <li>
+              <a class="footer__link" data-github-href="repo" href="#" target="_blank" rel="noopener noreferrer" hidden><span data-i18n="footer.github">GitHub</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-external"></use></svg></a>
+              <span class="footer__link is-pending" data-github-pending aria-disabled="true" title="Pendiente de publicar" data-i18n-title="common.pendingRelease"><span data-i18n="footer.github">GitHub</span><span class="pending-pill" data-i18n="common.pendingRelease">Pendiente de publicar</span></span>
+            </li>
+            <li>
+              <a class="footer__link" data-github-href="releases" href="#" target="_blank" rel="noopener noreferrer" hidden><span data-i18n="footer.releases">GitHub Releases</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-external"></use></svg></a>
+              <span class="footer__link is-pending" data-github-pending aria-disabled="true" title="Pendiente de publicar" data-i18n-title="common.pendingRelease"><span data-i18n="footer.releases">GitHub Releases</span><span class="pending-pill" data-i18n="common.pendingRelease">Pendiente de publicar</span></span>
+            </li>
+            <li>
+              <a class="footer__link" data-github-href="issues" href="#" target="_blank" rel="noopener noreferrer" hidden><span data-i18n="footer.issues">Informar de un problema</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-external"></use></svg></a>
+              <span class="footer__link is-pending" data-github-pending aria-disabled="true" title="Pendiente de publicar" data-i18n-title="common.pendingRelease"><span data-i18n="footer.issues">Informar de un problema</span><span class="pending-pill" data-i18n="common.pendingRelease">Pendiente de publicar</span></span>
+            </li>
+            <li><a class="footer__link" href="SECURITY.md" target="_blank" rel="noopener"><span data-i18n="footer.security">Seguridad y privacidad</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-external"></use></svg></a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__col">
+          <h3 data-i18n="footer.legalTitle">Legal y privacidad</h3>
+          <p class="footer__label" data-i18n="footer.licenseLabel">Licencia</p>
+          <p class="footer__legal" data-i18n="footer.license">Sin licencia pública especificada</p>
+          <p class="footer__label" data-i18n="footer.privacyLabel">Privacidad de esta web</p>
+          <p class="footer__legal" data-i18n="footer.privacy">Sin cuentas, nube ni telemetría. Tu preferencia de idioma se guarda solo en este navegador.</p>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 Tabvire</p>
+        <p data-i18n="footer.license">Sin licencia pública especificada</p>
+      </div>
+    </div>
+  </footer>
+  <noscript>
+    <p class="noscript"><span lang="es">Tabvire necesita JavaScript para cambiar de idioma y cargar los datos de la release. El contenido principal sigue disponible sin él.</span> <span lang="en">Tabvire needs JavaScript to switch language and load the release details. The main content remains available without it.</span></p>
+  </noscript>
+</body>
+</html>

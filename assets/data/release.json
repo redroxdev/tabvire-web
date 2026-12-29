@@ -1,0 +1,25 @@
+{
+  "version": "3.1.0",
+  "displayVersion": "3.1",
+  "releaseDate": "2026-12-29",
+  "channel": "stable",
+  "downloadsAvailable": false,
+  "files": {
+    "android": {
+      "name": "Tabvire.apk",
+      "platform": "Android 4.1+",
+      "version": "3.1",
+      "versionCode": 30,
+      "sizeBytes": 1880345,
+      "sha256": "f5bd37a72c934868d598c1962abfbd6a4110e4594a23b6c61d20622e2ed1bb26"
+    },
+    "windows": {
+      "name": "Tabvire-Setup.exe",
+      "platform": "Windows 10/11 x64",
+      "version": "3.1",
+      "sizeBytes": 37469696,
+      "sha256": "986235a0c2162f541076f4ef86d8c20be3dbd17281fdb645c44d44d13c90158a"
+    }
+  },
+  "availabilityNote": "Downloads stay disabled until GITHUB_REPO is set in assets/js/site.js, downloadsAvailable is true, and both release assets are uploaded to GitHub Releases."
+}
