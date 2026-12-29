@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Replace YOUR-GITHUB-USERNAME and the repository name before publishing.
-Sitemap: https://YOUR-GITHUB-USERNAME.github.io/tabvire-web/sitemap.xml
+Sitemap: https://redroxdev.github.io/tabvire-web/sitemap.xml

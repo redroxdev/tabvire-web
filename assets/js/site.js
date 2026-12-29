@@ -16,7 +16,7 @@
      clearly marked as pending publication.
      ------------------------------------------------------------------------ */
   const SITE_CONFIG = {
-    GITHUB_REPO: ""
+    GITHUB_REPO: "redroxdev/tabvire-web"
   };
 
   /* Mirrors assets/data/release.json so the page also works when opened
@@ -26,7 +26,7 @@
     displayVersion: "3.1",
     releaseDate: "2026-12-29",
     channel: "stable",
-    downloadsAvailable: false,
+    downloadsAvailable: true,
     files: {
       android: {
         name: "Tabvire.apk",

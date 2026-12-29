@@ -1,10 +1,10 @@
 # Tabvire — static product website
 
-Production-ready, dependency-free marketing site for **Tabvire 3.0**, the app that turns an old Android tablet (Android 4.1+, minSdk 16) into a smart secondary display for a Windows PC.
+Production-ready, dependency-free marketing site for **Tabvire 3.1**, the app that turns an old Android tablet (Android 4.1+, minSdk 16) into a smart secondary display for a Windows PC.
 
 The site is plain HTML, CSS and JavaScript. It has no build step, no npm dependencies, no external fonts, no CDN and no analytics. All paths are relative, so it works from a GitHub Pages project subpath or any other static host.
 
-> **Publication status:** the repository is local only. No remote has been configured, nothing has been pushed or published, and no GitHub Releases exist yet. Download and GitHub controls therefore render as disabled “Pendiente de publicar” / “Pending release” states until the steps below are completed.
+> **Publication:** [Website](https://redroxdev.github.io/tabvire-web/) | [Latest downloads](https://github.com/redroxdev/tabvire-web/releases/latest)
 
 ## What is on the page
 
