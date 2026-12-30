@@ -40,8 +40,8 @@
         name: "Tabvire-Setup.exe",
         platform: "Windows 10/11 x64",
         version: "3.1",
-        sizeBytes: 37472256,
-        sha256: "c728bb5ab22d3856589f592a796751eeadb432997c00a7350d347052582ae969"
+        sizeBytes: 37473792,
+        sha256: "500ab2e701f22169176ffe668361f44ae268d200f9cea7408a269a07bf410e7e"
       }
     },
     availabilityNote: "Downloads stay disabled until GITHUB_REPO is set in assets/js/site.js, downloadsAvailable is true, and both release assets are uploaded to GitHub Releases."
@@ -66,8 +66,6 @@
       "nav.pending": "Pendiente",
       "common.pendingRelease": "Pendiente de publicar",
       "common.pendingShort": "Pendiente",
-      "downloads.withdrawn": "Retirado",
-      "downloads.windowsNotice": "La descarga para Windows se ha retirado. Si conservas una copia anterior, no ejecutes el instalador.",
       "common.available": "Disponible",
       "common.representation": "Representación de la interfaz",
       "common.representationMeta": "Tablet 16:10 · Panel en vivo",
@@ -531,8 +529,6 @@
       "nav.pending": "Pending",
       "common.pendingRelease": "Pending release",
       "common.pendingShort": "Pending",
-      "downloads.withdrawn": "Withdrawn",
-      "downloads.windowsNotice": "The Windows download has been withdrawn. If you have an earlier copy, do not run the installer.",
       "common.available": "Available",
       "common.representation": "Interface representation",
       "common.representationMeta": "16:10 tablet · Live dashboard",

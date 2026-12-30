@@ -17,8 +17,8 @@
       "name": "Tabvire-Setup.exe",
       "platform": "Windows 10/11 x64",
       "version": "3.1",
-      "sizeBytes": 37472256,
-      "sha256": "c728bb5ab22d3856589f592a796751eeadb432997c00a7350d347052582ae969"
+      "sizeBytes": 37473792,
+      "sha256": "500ab2e701f22169176ffe668361f44ae268d200f9cea7408a269a07bf410e7e"
     }
   },
   "availabilityNote": "Downloads stay disabled until GITHUB_REPO is set in assets/js/site.js, downloadsAvailable is true, and both release assets are uploaded to GitHub Releases."
