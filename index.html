@@ -33,7 +33,7 @@
   <meta name="twitter:image" content="assets/img/og-image.png" id="twitter-image">
 
   <link rel="stylesheet" href="assets/css/styles.css">
-  <script src="assets/js/site.js?v=weather-privacy" defer></script>
+  <script src="assets/js/site.js?v=windows-withdrawn" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#inicio" data-i18n="skip">Saltar al contenido</a>
@@ -693,7 +693,7 @@
             <span class="step__num">01</span>
             <div>
               <h3 data-i18n="step.1.title">Instala Tabvire Server en el PC.</h3>
-              <p data-i18n="step.1.body">Ejecuta Tabvire-Setup.exe. Node 24 va incluido, así que no tienes que instalar nada más. El servidor usa tu IPv4 privada y el puerto 8080 por defecto.</p>
+              <p data-i18n="downloads.windowsNotice">La descarga para Windows se ha retirado. Si conservas una copia anterior, no ejecutes el instalador.</p>
               <span class="step__meta" data-i18n="step.1.meta">Windows 10/11 x64</span>
             </div>
           </li>
@@ -914,24 +914,10 @@
               <div class="download-card__file">
                 <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"></use></svg>
                 <code>Tabvire-Setup.exe</code>
-                <span class="status-pill status-pill--pending" data-release-pending><i></i><span data-i18n="common.pendingRelease">Pendiente de publicar</span></span>
-                <span class="status-pill status-pill--ready" data-release-ready hidden><i></i><span data-i18n="common.available">Disponible</span></span>
+                <span class="status-pill status-pill--pending"><i></i><span data-i18n="downloads.withdrawn">Retirado</span></span>
               </div>
 
-              <dl class="file-facts">
-                <div><dt data-i18n="downloads.versionLabel">Versión</dt><dd data-file-version="windows">3.0</dd></div>
-                <div><dt data-i18n="downloads.sizeLabel">Tamaño</dt><dd data-file-size="windows">35,7 MB</dd></div>
-                <div class="file-facts__wide"><dt data-i18n="downloads.shaLabel">SHA-256</dt><dd><code class="hash" data-file-sha="windows">c728bb5ab22d3856589f592a796751eeadb432997c00a7350d347052582ae969</code></dd></div>
-              </dl>
-
-              <a class="btn btn--primary btn--block" data-download-href="windows" href="#" target="_blank" rel="noopener noreferrer" hidden>
-                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg>
-                <span data-i18n="downloads.exeBtn">Descargar Tabvire-Setup.exe</span>
-              </a>
-              <span class="btn btn--primary btn--block is-disabled" data-download-pending="windows" aria-disabled="true">
-                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg>
-                <span data-i18n="common.pendingRelease">Pendiente de publicar</span>
-              </span>
+              <p data-i18n="downloads.windowsNotice">La descarga para Windows se ha retirado. Si conservas una copia anterior, no ejecutes el instalador.</p>
             </article>
           </div>
         </div>
@@ -954,10 +940,7 @@
             <div class="install__col">
               <h4><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-monitor"></use></svg><span data-i18n="downloads.windowsInstallTitle">En el PC</span></h4>
               <ol>
-                <li data-i18n="downloads.windows.1">Windows puede mostrar «Windows protegió su PC» porque Tabvire-Setup.exe no tiene firma digital. Antes de ejecutarlo, abre PowerShell en la carpeta de descarga y escribe Get-FileHash .\Tabvire-Setup.exe. Compara el resultado con el SHA-256 de la tarjeta de Windows. Si no coincide, no lo ejecutes. Mantén SmartScreen activado.</li>
-                <li data-i18n="downloads.windows.2">Sigue el asistente. Node 24 va incluido: no instales nada aparte.</li>
-                <li data-i18n="downloads.windows.3">Abre Tabvire Server y permite el acceso solo en redes privadas si el firewall pregunta.</li>
-                <li data-i18n="downloads.windows.4">Comprueba la IPv4 privada y el puerto 8080. Personaliza tus accesos desde «Personalizar Deck».</li>
+                <li data-i18n="downloads.windowsNotice">La descarga para Windows se ha retirado. Si conservas una copia anterior, no ejecutes el instalador.</li>
               </ol>
             </div>
           </div>
@@ -1044,9 +1027,7 @@
                     <div>
                       <h4><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-monitor"></use></svg><span data-i18n="docs.install.windowsTitle">En el PC</span></h4>
                       <ol class="doc-steps">
-                        <li data-i18n="docs.install.windows.1">Ejecuta Tabvire-Setup.exe y completa el asistente. Node 24 se instala con la aplicación.</li>
-                        <li data-i18n="docs.install.windows.2">Abre Tabvire Server. Si el firewall pregunta, permite solo redes privadas.</li>
-                        <li data-i18n="docs.install.windows.3">Deja el equipo encendido. El servidor usará tu IPv4 privada y el puerto 8080 por defecto.</li>
+                        <li data-i18n="downloads.windowsNotice">La descarga para Windows se ha retirado. Si conservas una copia anterior, no ejecutes el instalador.</li>
                       </ol>
                     </div>
                   </div>
