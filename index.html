@@ -921,7 +921,7 @@
               <dl class="file-facts">
                 <div><dt data-i18n="downloads.versionLabel">Versión</dt><dd data-file-version="windows">3.1</dd></div>
                 <div><dt data-i18n="downloads.sizeLabel">Tamaño</dt><dd data-file-size="windows">35,7 MB</dd></div>
-                <div class="file-facts__wide"><dt data-i18n="downloads.shaLabel">SHA-256</dt><dd><code class="hash" data-file-sha="windows">500ab2e701f22169176ffe668361f44ae268d200f9cea7408a269a07bf410e7e</code></dd></div>
+                <div class="file-facts__wide"><dt data-i18n="downloads.shaLabel">SHA-256</dt><dd><code class="hash" data-file-sha="windows">84d36ab32af5ca6db82b112e999749bfbe5c15f65ee0ffe8101a050ef71eb5fe</code></dd></div>
               </dl>
 
               <a class="btn btn--primary btn--block" data-download-href="windows" href="#" target="_blank" rel="noopener noreferrer" hidden>
@@ -1044,7 +1044,7 @@
                     <div>
                       <h4><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-monitor"></use></svg><span data-i18n="docs.install.windowsTitle">En el PC</span></h4>
                       <ol class="doc-steps">
-                        <li data-i18n="docs.install.windows.1">Ejecuta Tabvire-Setup.exe y completa el asistente. Node 24 se instala con la aplicación.</li>
+                        <li data-i18n="docs.install.windows.1">Ejecuta Tabvire-Setup.exe y completa el asistente. Node 24 se instala con la aplicación. Ahí puedes marcar si Tabvire se inicia en segundo plano con Windows; también puedes cambiarlo después en la ventana de Tabvire Server.</li>
                         <li data-i18n="docs.install.windows.2">Abre Tabvire Server. Si el firewall pregunta, permite solo redes privadas.</li>
                         <li data-i18n="docs.install.windows.3">Deja el equipo encendido. El servidor usará tu IPv4 privada y el puerto 8080 por defecto.</li>
                       </ol>
@@ -1145,10 +1145,10 @@
               <div class="docs__layout">
                 <div class="docs__content">
                   <h3 data-i18n="docs.weather.title">Open-Meteo, sin clave API.</h3>
-                  <p class="docs__intro" data-i18n="docs.weather.intro">La versión 3.1.2 usa una ubicación predeterminada. El selector que se explica a continuación está en desarrollo. En esa versión futura, el tiempo estará desactivado hasta que elijas una ubicación. Puedes usar el centro de tu ciudad.</p>
+                  <p class="docs__intro" data-i18n="docs.weather.intro">El tiempo usa Open-Meteo y no necesita clave API. Elige tu ciudad en Tabvire Server; la tablet mostrará ese lugar. Si no eliges ninguno, el tiempo queda desactivado.</p>
                   <ol class="doc-steps">
-                    <li data-i18n-html="docs.weather.step1">En Tabvire Server, abre Ubicación del tiempo e introduce la latitud y la longitud en grados decimales. Usa valores negativos para el sur y el oeste.</li>
-                    <li data-i18n-html="docs.weather.step2">Guarda e inicia el servidor. Si ya está activo, detenlo y vuelve a iniciarlo. Las coordenadas se guardan en el PC y se envían a Open-Meteo. Para desactivar el tiempo, vacía ambos campos y repite estos pasos.</li>
+                    <li data-i18n-html="docs.weather.step1">En Tabvire Server, pulsa Ubicación del tiempo, escribe el nombre de tu ciudad, elige la coincidencia correcta en la lista y pulsa Guardar.</li>
+                    <li data-i18n-html="docs.weather.step2">Si el servidor está activo, se reinicia solo para aplicar el cambio. La ubicación se guarda en el PC y se envía a Open-Meteo. Para desactivar el tiempo, pulsa Quitar.</li>
                     <li data-i18n="docs.weather.step3">Desliza a la izquierda sobre el tiempo en vivo para abrir la previsión de 7 días. La vista actual se oculta y la previsión no lleva fondo de tarjeta; desliza a la derecha para volver.</li>
                   </ol>
                 </div>
