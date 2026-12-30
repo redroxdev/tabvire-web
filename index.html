@@ -33,7 +33,7 @@
   <meta name="twitter:image" content="assets/img/og-image.png" id="twitter-image">
 
   <link rel="stylesheet" href="assets/css/styles.css">
-  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/site.js?v=weather-privacy" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#inicio" data-i18n="skip">Saltar al contenido</a>
@@ -167,7 +167,7 @@
 
           <figure class="hero__figure" data-reveal>
             <div class="tablet-wrap">
-              <div class="tablet" role="img" aria-label="Tablet con el panel de Tabvire: reloj digital 10:42, tiempo en [location removed], tarjeta de música, métricas del PC y rail lateral PC, Noticias y Mes." data-i18n-aria-label="hero.mockAria">
+              <div class="tablet" role="img" aria-label="Tablet con el panel de Tabvire: reloj digital 10:42, tiempo local, tarjeta de música, métricas del PC y rail lateral PC, Noticias y Mes." data-i18n-aria-label="hero.mockAria">
                 <div class="tablet__screen">
                   <div class="dash" aria-hidden="true">
                     <div class="dash__clock">
@@ -182,7 +182,7 @@
                         <svg class="w-icon" aria-hidden="true" focusable="false"><use href="#i-partly"></use></svg>
                         <div class="dash__temp"><strong>17°</strong><span data-i18n="mock.condition">Parcialmente nublado</span></div>
                       </div>
-                      <div class="dash__loc">[location removed]</div>
+                      <div class="dash__loc"><span data-i18n="weather.city">Tu ciudad</span></div>
                       <div class="dash__weather-meta">
                         <span><b>19°</b> / 11°</span>
                         <span data-i18n="mock.feels">Sensación 16°</span>
@@ -303,7 +303,7 @@
               <div class="feature__text">
                 <p class="feature__kicker" data-i18n="feat.weather.kicker">Tiempo</p>
                 <h3 class="feature__title" data-i18n="feat.weather.title">El tiempo, sin abrir otra app.</h3>
-                <p class="feature__body" data-i18n="feat.weather.body">Datos en vivo de Open-Meteo para [location removed] por defecto, con ubicación configurable mediante argumentos de lanzamiento avanzados.</p>
+                <p class="feature__body" data-i18n="feat.weather.body">Open-Meteo ofrece el tiempo actual y la previsión de siete días para la ubicación configurada en el PC.</p>
                 <ul class="tick-list">
                   <li data-i18n="feat.weather.point1">Sensación térmica, humedad, viento y rachas con dirección, nubosidad, lluvia, presión, máxima y mínima, probabilidad de lluvia, UV, amanecer y atardecer.</li>
                   <li data-i18n="feat.weather.point2">Previsión de 7 días: se superpone al tiempo en vivo al deslizar a la izquierda, sin fondo de tarjeta. La vista actual se oculta mientras está abierta.</li>
@@ -318,7 +318,7 @@
                       <svg class="w-icon w-icon--lg" focusable="false"><use href="#i-partly"></use></svg>
                       <div><strong>17°</strong><span data-i18n="mock.condition">Parcialmente nublado</span></div>
                     </div>
-                    <p class="weather-state__place">[location removed] <span>· <b>19°</b> / 11°</span></p>
+                    <p class="weather-state__place"><span data-i18n="weather.city">Tu ciudad</span> <span>· <b>19°</b> / 11°</span></p>
                     <div class="weather-state__grid">
                       <span data-i18n="wm.feels">Sensación 16°</span>
                       <span data-i18n="wm.humidity">Humedad 64%</span>
@@ -1145,10 +1145,10 @@
               <div class="docs__layout">
                 <div class="docs__content">
                   <h3 data-i18n="docs.weather.title">Open-Meteo, sin clave API.</h3>
-                  <p class="docs__intro" data-i18n="docs.weather.intro">El tiempo y la previsión de 7 días llegan de Open-Meteo. La ubicación por defecto es [location removed]. Todavía no hay un ajuste visual para cambiarla.</p>
+                  <p class="docs__intro" data-i18n="docs.weather.intro">La versión 3.1.2 usa una ubicación predeterminada. El selector que se explica a continuación está en desarrollo. En esa versión futura, el tiempo estará desactivado hasta que elijas una ubicación. Puedes usar el centro de tu ciudad.</p>
                   <ol class="doc-steps">
-                    <li data-i18n-html="docs.weather.step1">Para usar otra ubicación, inicia la app con los argumentos avanzados <code>--latitude</code> y <code>--longitude</code>, en grados decimales.</li>
-                    <li data-i18n-html="docs.weather.step2">Ejemplo: <code>--latitude 41.3874 --longitude 2.1686</code> (Barcelona). Las latitudes al sur y las longitudes al oeste se escriben en negativo.</li>
+                    <li data-i18n-html="docs.weather.step1">En Tabvire Server, abre Ubicación del tiempo e introduce la latitud y la longitud en grados decimales. Usa valores negativos para el sur y el oeste.</li>
+                    <li data-i18n-html="docs.weather.step2">Guarda e inicia el servidor. Si ya está activo, detenlo y vuelve a iniciarlo. Las coordenadas se guardan en el PC y se envían a Open-Meteo. Para desactivar el tiempo, vacía ambos campos y repite estos pasos.</li>
                     <li data-i18n="docs.weather.step3">Desliza a la izquierda sobre el tiempo en vivo para abrir la previsión de 7 días. La vista actual se oculta y la previsión no lleva fondo de tarjeta; desliza a la derecha para volver.</li>
                   </ol>
                 </div>
@@ -1156,8 +1156,8 @@
                   <h4 data-i18n="docs.asideTitle">En resumen</h4>
                   <dl class="doc-facts">
                     <div><dt data-i18n="docs.weather.fact1.t">Proveedor</dt><dd>Open-Meteo</dd></div>
-                    <div><dt data-i18n="docs.weather.fact2.t">Ubicación</dt><dd>[location removed]</dd></div>
-                    <div><dt data-i18n="docs.weather.fact3.t">Cambio</dt><dd><code>--latitude</code> <code>--longitude</code></dd></div>
+                    <div><dt data-i18n="docs.weather.fact2.t">Ubicación</dt><dd><span data-i18n="weather.city">Tu ciudad</span></dd></div>
+                    <div><dt data-i18n="docs.weather.fact3.t">Cambio</dt><dd>Tabvire Server</dd></div>
                     <div><dt data-i18n="docs.weather.fact4.t">Clave API</dt><dd data-i18n="docs.weather.fact4.d">No necesita</dd></div>
                   </dl>
                   <p class="doc-callout" data-i18n="docs.weather.callout">Sin Internet, el tiempo no puede actualizarse. El resto del panel local sigue funcionando.</p>
@@ -1236,7 +1236,7 @@
                     </div>
                     <div class="trouble-item">
                       <h4 data-i18n="docs.trouble.t4.title">No hay tiempo ni noticias</h4>
-                      <p data-i18n="docs.trouble.t4.body">Ambos necesitan Internet. Comprueba la conexión del PC y, si usas una ubicación personalizada, los argumentos --latitude y --longitude.</p>
+                      <p data-i18n="docs.trouble.t4.body">Ambos necesitan Internet. Comprueba la conexión y la ubicación del tiempo en el PC.</p>
                     </div>
                     <div class="trouble-item">
                       <h4 data-i18n="docs.trouble.t5.title">El firewall sigue bloqueando</h4>

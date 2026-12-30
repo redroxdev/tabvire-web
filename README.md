@@ -4,6 +4,11 @@ Production-ready, dependency-free marketing site for **Tabvire 3.1**, the app th
 
 The site is plain HTML, CSS and JavaScript. It has no build step, no npm dependencies, no external fonts, no CDN and no analytics. All paths are relative, so it works from a GitHub Pages project subpath or any other static host.
 
+> [!WARNING]
+> **Windows installer 3.1.2:** Microsoft Defender flagged `Tabvire-Setup.exe` as `Trojan:Win32/Wacatac.B!ml` on one PC. The cause is unresolved. Do not run or restore the installer. Keep antivirus protection enabled. A matching SHA-256 confirms that the file matches the release, not that it is safe.
+>
+> **Instalador de Windows 3.1.2:** Microsoft Defender detectó `Trojan:Win32/Wacatac.B!ml` en `Tabvire-Setup.exe` en un equipo. La causa sigue sin confirmarse. No ejecutes ni restaures el instalador. Mantén el antivirus activado. Que el SHA-256 coincida confirma que el archivo es el publicado, no que sea seguro.
+
 > **Publication:** [Website](https://redroxdev.github.io/tabvire-web/) | [Latest downloads](https://github.com/redroxdev/tabvire-web/releases/latest)
 
 ## What is on the page
@@ -243,7 +248,7 @@ To preview in English without changing the browser language, click **EN** in the
 - Tabvire Server 3.0: WinForms + local Node 24 server, bundled in the Windows installer; Windows 10/11 x64, verified on Windows 11 x64.
 - Private IPv4 LAN/Wi-Fi connection, default port 8080, no USB, no router port forwarding; private-network firewall permission may be needed.
 - Reconnect retry every 4 seconds.
-- Seven-segment clock/date; live weather from Open-Meteo, default [location removed], override via `--latitude` and `--longitude`; 7-day forecast overlay by swiping left, live weather hidden, no card background.
+- Seven-segment clock/date; live weather from Open-Meteo, preset location in 3.1.2, configurable via `--latitude` and `--longitude`; 7-day forecast overlay by swiping left, live weather hidden, no card background.
 - News from Google News RSS for MMA, UFC and boxing; dismiss, clear and unread badge.
 - CPU/GPU/RAM gauges with 30-sample history, GPU name, VRAM, disk usage and network rates; optional temperatures via LibreHardwareMonitor, OpenHardwareMonitor, NVIDIA or Windows counters.
 - Media card with album artwork from the Windows media session or Deezer/iTunes fallback (Spotify commonly needs the fallback), title/artist, transport actions where the session supports them, progress/position/duration, per-app mute and master volume ±5% with OSD.
