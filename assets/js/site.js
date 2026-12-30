@@ -22,7 +22,7 @@
   /* Mirrors assets/data/release.json so the page also works when opened
      directly from disk, where fetch() is blocked. Update both together. */
   const FALLBACK_RELEASE = {
-    version: "3.1.1",
+    version: "3.1.2",
     displayVersion: "3.1",
     releaseDate: "2026-12-30",
     channel: "stable",
@@ -40,8 +40,8 @@
         name: "Tabvire-Setup.exe",
         platform: "Windows 10/11 x64",
         version: "3.1",
-        sizeBytes: 37471744,
-        sha256: "a1fa8df08c79ee479f6a361ab86b0627bc262ae5aac85443c2710abe82b01d11"
+        sizeBytes: 37472256,
+        sha256: "c728bb5ab22d3856589f592a796751eeadb432997c00a7350d347052582ae969"
       }
     },
     availabilityNote: "Downloads stay disabled until GITHUB_REPO is set in assets/js/site.js, downloadsAvailable is true, and both release assets are uploaded to GitHub Releases."
